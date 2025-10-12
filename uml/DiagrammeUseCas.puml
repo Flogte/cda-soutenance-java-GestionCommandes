@@ -1,0 +1,55 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+
+actor "Utilisateur" as user
+
+rectangle "Site de Vente en Ligne" {
+
+  package "Initialisation" #LightBlue {
+    usecase "UC1: Lire fichier\nProduits.txt" as UC1
+    usecase "UC2: Lire fichier\nCommandes.txt" as UC2
+  }
+
+  package "Consultation" #LightGreen {
+    usecase "UC3: Afficher tous\nles produits" as UC3
+    usecase "UC4: Afficher toutes\nles commandes" as UC4
+    usecase "UC5: Afficher une\ncommande spécifique" as UC5
+  }
+
+  package "Gestion" #LightYellow {
+    usecase "UC6: Livrer les\ncommandes" as UC6
+    usecase "UC7: Modifier une\ncommande non livrée" as UC7
+  }
+
+  package "Rapports & Sauvegarde" #LightPink {
+    usecase "UC8: Calculer total\ndes ventes" as UC8
+    usecase "UC9: Envoyer état\npar email" as UC9
+    usecase "UC10: Backup FTP\navec AES" as UC10
+  }
+}
+
+
+
+' Relations utilisateur
+user --> UC1
+user --> UC2
+user --> UC3
+user --> UC4
+user --> UC5
+user --> UC6
+user --> UC7
+user --> UC8
+user --> UC9
+user --> UC10
+
+' Relations entre use cases
+UC6 ..> UC3 : <<update>>
+UC7 ..> UC5 : <<include>>
+
+' Relations avec acteurs externes
+UC10 --> ftp
+UC9 --> email
+
+@enduml

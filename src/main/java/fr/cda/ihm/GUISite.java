@@ -1,0 +1,160 @@
+package fr.cda.ihm;
+
+
+import fr.cda.controllers.SiteController;
+import fr.cda.util.LoggerUtil;
+
+import java.io.IOException;
+
+
+// Classe de definition de l'IHM principale de l'application mediatheque
+
+public class GUISite implements FormulaireInt
+{
+    private SiteController siteController;  // la mediatheque
+
+
+    public GUISite(SiteController siteController)
+    {
+        this.siteController = siteController;
+
+        // charger les produits
+        siteController.chargerProduitsDepuisFichier();
+        siteController.chargerBonsDeCommandeDepuisFichier();
+
+        // Creation du formulaire
+        Formulaire form = new Formulaire("Site de vente",this,1400,730);
+
+        //  Creation des elements de l'IHM
+        //
+        form.setPosition(20,10);
+        form.addLabel("Afficher/modifier les produits du stock");
+        form.addButton("AFF_STOCK","Afficher stock");
+        form.addButton("MODIF_STOCK","Modifier stock");
+        form.addLabel("");
+        form.addLabel("Afficher tous les bons de commande");
+        form.addButton("AFF_COMMANDES","Afficher commandes");
+        form.addLabel("");
+        form.addLabel("Rechercher/modifier une commande par numéro :");
+        form.addText("NUM_COMMANDE", "", true, "");
+        form.addButton("AFF_UNE_COMMANDE","Afficher");
+        form.addButton("MODIFIER_COMMANDE","Modifier");
+        form.addLabel("");
+        form.addButton("LIVRER","Livrer");
+        form.addLabel("");
+        form.addButton("AFFICHER_TOTALVENTES","Afficher total ventes livrées");
+        form.addLabel("");
+        form.setPosition(20,650);
+        form.addButton("FERMER","FERMER");
+        form.setPosition(350,0);
+        form.addZoneText("RESULTATS","Resultats",
+                            true,
+                            "",
+                            1000,700);
+
+        // Affichage du formulaire
+        form.afficher();
+    }
+
+    // Methode appellee quand on clique dans un bouton
+    public void submit(Formulaire form,String nomSubmit) throws IOException {
+
+        if (nomSubmit.equals("AFF_STOCK"))
+            {
+                LoggerUtil.log.info("Afficher tous les produits du stock.");
+                String res = siteController.afficherStockProduits();;
+            form.setValeurChamp("RESULTATS",res);
+
+          }
+
+        if (nomSubmit.equals("MODIF_STOCK"))
+        {
+            LoggerUtil.log.info("Modifier tous les produits du stock.");
+            siteController.envoyerMail();
+            String res = "Mail envoyé";
+            form.setValeurChamp("RESULTATS",res);
+
+        }
+
+
+
+        if (nomSubmit.equals("AFF_COMMANDES"))
+            {
+                LoggerUtil.log.info("Afficher toutes les commandes.");
+                String res = siteController.afficherToutesLesCommandes();;
+                form.setValeurChamp("RESULTATS",res);
+            }
+
+        if (nomSubmit.equals("AFF_UNE_COMMANDE"))
+            {
+                String saisie = form.getValeurChamp("NUM_COMMANDE");
+                if(saisie == null || saisie.isBlank()){
+                    form.setValeurChamp("RESULTATS", "Veuillez saisir un numéro de commande.");
+                    return;
+                }
+
+                int numCommande;
+                try {
+                    numCommande = Integer.parseInt(saisie);
+                }catch(NumberFormatException e){
+                    form.setValeurChamp("RESULTATS", "Le numéro de commande doit être un nombre.");
+                    return;
+                }
+
+                if (!siteController.existeCommande(numCommande)){
+                    form.setValeurChamp("RESULTATS", "Aucune commande trouvée pour ce numéro : " + numCommande);
+                    return;
+                }
+                String res = siteController.afficherUneCommande(numCommande);
+                form.setValeurChamp("RESULTATS",res);
+            }
+
+        if(nomSubmit.equals("MODIFIER_COMMANDE")){
+            String saisie = form.getValeurChamp("NUM_COMMANDE");
+            if(saisie == null || saisie.isBlank()){
+                form.setValeurChamp("RESULTATS", "Veuillez saisir un numéro de commande.");
+                return;
+            }
+
+            int numCommande;
+            try {
+                numCommande = Integer.parseInt(saisie);
+            }catch(NumberFormatException e){
+                form.setValeurChamp("RESULTATS", "Le numéro de commande doit être un entier.");
+                return;
+            }
+
+            if (siteController.commandeEstModifiable(numCommande)) {
+                GUIModifierCommande ihmModifCommande = new GUIModifierCommande(siteController, numCommande);
+                form.setValeurChamp("RESULTATS", "");
+                form.setValeurChamp("NUM_COMMANDE","");
+            } else {
+                String res = "Modification impossible car la commande a déjà été livrée.";
+                form.setValeurChamp("RESULTATS", res);
+
+            }
+        }
+
+        if (nomSubmit.equals("LIVRER"))
+        {
+            String res = siteController.livrerCommandes();;
+            form.setValeurChamp("RESULTATS",res);
+            siteController.sauvegarderCommandesDansFichier();
+            siteController.sauvegarderProduitsDansFichier();
+        }
+
+
+        if (nomSubmit.equals("AFFICHER_TOTALVENTES"))
+        {
+            String res = siteController.afficherTotalVentesLivrees();
+            form.setValeurChamp("RESULTATS", res);
+        }
+
+        if (nomSubmit.equals("FERMER"))
+            {
+             form.fermer();
+            }
+
+    }
+
+}

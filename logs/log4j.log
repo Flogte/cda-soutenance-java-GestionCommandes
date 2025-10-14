@@ -1,0 +1,79 @@
+[INFO ] 2025-10-14 12:19:21.265 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-14 12:19:21.358 [main] LoggerUtil - LIVRE-1;Les Miserables de Victor Hugo;8.5;0
+[INFO ] 2025-10-14 12:19:21.358 [main] LoggerUtil - LIVRE-2;La Peste de Albert Camus;8.5;4
+[INFO ] 2025-10-14 12:19:21.359 [main] LoggerUtil - VETEMENT-1;Pantalon bleu taille 44 homme;12.0;4
+[INFO ] 2025-10-14 12:19:21.359 [main] LoggerUtil - VETEMENT-2;Pantalon jean femme 48;23.0;4
+[INFO ] 2025-10-14 12:19:21.359 [main] LoggerUtil - VETEMENT-3;T-shirt rose femme 52;30.0;6
+[INFO ] 2025-10-14 12:19:21.360 [main] LoggerUtil - LIVRE-3;Le Père Goriot de Honoré de Balzac;11.0;15
+[INFO ] 2025-10-14 12:19:21.360 [main] LoggerUtil - LIVRE-4;L'étranger de Albert Camus;11.0;5
+[INFO ] 2025-10-14 12:19:21.360 [main] LoggerUtil - LIVRE-5;Voyage au bout de la nuit de Louis-ferdinand Céline;11.0;3
+[INFO ] 2025-10-14 12:19:21.361 [main] LoggerUtil - BD-1;Tintin au Tibet;11.5;2
+[INFO ] 2025-10-14 12:19:21.361 [main] LoggerUtil - BD-2;Spirou et Fantasio;11.5;2
+[INFO ] 2025-10-14 12:19:21.376 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-14 12:19:21.376 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-14 12:19:21.376 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[INFO ] 2025-10-14 12:19:21.377 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-14 12:19:21.377 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-14 12:19:21.377 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[INFO ] 2025-10-14 12:19:21.377 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[INFO ] 2025-10-14 12:19:21.377 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[INFO ] 2025-10-14 12:19:21.377 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-14 12:19:55.116 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-14 12:19:57.455 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-14 12:20:14.465 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-14 12:20:15.986 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-14 12:37:28.216 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-14 12:37:28.259 [main] LoggerUtil - LIVRE-1;Les Miserables de Victor Hugo;8.5;0
+[INFO ] 2025-10-14 12:37:28.259 [main] LoggerUtil - LIVRE-2;La Peste de Albert Camus;8.5;2
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - VETEMENT-1;Pantalon bleu taille 44 homme;12.0;0
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - VETEMENT-2;Pantalon jean femme 48;23.0;4
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - VETEMENT-3;T-shirt rose femme 52;30.0;6
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - LIVRE-3;Le Père Goriot de Honoré de Balzac;11.0;15
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - LIVRE-4;L'étranger de Albert Camus;11.0;5
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - LIVRE-5;Voyage au bout de la nuit de Louis-ferdinand Céline;11.0;3
+[INFO ] 2025-10-14 12:37:28.260 [main] LoggerUtil - BD-1;Tintin au Tibet;11.5;2
+[INFO ] 2025-10-14 12:37:28.261 [main] LoggerUtil - BD-2;Spirou et Fantasio;11.5;2
+[INFO ] 2025-10-14 12:37:28.278 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-14 12:37:28.278 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-14 12:37:28.278 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[INFO ] 2025-10-14 12:37:28.278 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-14 12:37:28.278 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-14 12:37:28.279 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[INFO ] 2025-10-14 12:37:28.279 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[INFO ] 2025-10-14 12:37:28.279 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[INFO ] 2025-10-14 12:37:28.279 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-14 13:22:13.584 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-14 13:22:13.626 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-14 13:22:13.626 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[DEBUG] 2025-10-14 13:22:13.638 [main] LoggerUtil - Produit ajouté : | LIVRE-1      | Les Miserables de Victor Hugo                           |       8.50 |          0 |
+
+[DEBUG] 2025-10-14 13:22:13.638 [main] LoggerUtil - Produit ajouté : | LIVRE-2      | La Peste de Albert Camus                                |       8.50 |          2 |
+
+[DEBUG] 2025-10-14 13:22:13.638 [main] LoggerUtil - Produit ajouté : | VETEMENT-1   | Pantalon bleu taille 44 homme                           |      12.00 |          0 |
+
+[DEBUG] 2025-10-14 13:22:13.638 [main] LoggerUtil - Produit ajouté : | VETEMENT-2   | Pantalon jean femme 48                                  |      23.00 |          4 |
+
+[DEBUG] 2025-10-14 13:22:13.638 [main] LoggerUtil - Produit ajouté : | VETEMENT-3   | T-shirt rose femme 52                                   |      30.00 |          6 |
+
+[DEBUG] 2025-10-14 13:22:13.639 [main] LoggerUtil - Produit ajouté : | LIVRE-3      | Le Père Goriot de Honoré de Balzac                      |      11.00 |         15 |
+
+[DEBUG] 2025-10-14 13:22:13.639 [main] LoggerUtil - Produit ajouté : | LIVRE-4      | L'étranger de Albert Camus                              |      11.00 |          5 |
+
+[DEBUG] 2025-10-14 13:22:13.639 [main] LoggerUtil - Produit ajouté : | LIVRE-5      | Voyage au bout de la nuit de Louis-ferdinand Céline     |      11.00 |          3 |
+
+[DEBUG] 2025-10-14 13:22:13.639 [main] LoggerUtil - Produit ajouté : | BD-1         | Tintin au Tibet                                         |      11.50 |          2 |
+
+[DEBUG] 2025-10-14 13:22:13.640 [main] LoggerUtil - Produit ajouté : | BD-2         | Spirou et Fantasio                                      |      11.50 |          2 |
+
+[INFO ] 2025-10-14 13:22:13.641 [main] LoggerUtil - Lecture terminée : 10 produits chargés sur 10 lignes.
+[INFO ] 2025-10-14 13:22:13.641 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-14 13:22:13.641 [main] LoggerUtil - === Fin du chargement des produits ===
+[INFO ] 2025-10-14 13:22:13.644 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-14 13:22:13.645 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-14 13:22:13.645 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[INFO ] 2025-10-14 13:22:13.646 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-14 13:22:13.646 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-14 13:22:13.646 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[INFO ] 2025-10-14 13:22:13.646 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[INFO ] 2025-10-14 13:22:13.646 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[INFO ] 2025-10-14 13:22:13.646 [main] LoggerUtil - Commande 5 : LIVRE-1=1

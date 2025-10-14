@@ -30,7 +30,7 @@ public class GUISite implements FormulaireInt
         form.setPosition(20,10);
         form.addLabel("Afficher/modifier les produits du stock");
         form.addButton("AFF_STOCK","Afficher stock");
-        form.addButton("MODIF_STOCK","Modifier stock");
+//        form.addButton("MODIF_STOCK","Modifier stock");
         form.addLabel("");
         form.addLabel("Afficher tous les bons de commande");
         form.addButton("AFF_COMMANDES","Afficher commandes");
@@ -44,6 +44,8 @@ public class GUISite implements FormulaireInt
         form.addLabel("");
         form.addButton("AFFICHER_TOTALVENTES","Afficher total ventes livrées");
         form.addLabel("");
+        form.addLabel("Envoi du rapport des commandes livrées");
+        form.addButton("ENVOYER_MAIL","Envoyer Mail");
         form.setPosition(20,650);
         form.addButton("FERMER","FERMER");
         form.setPosition(350,0);
@@ -67,14 +69,11 @@ public class GUISite implements FormulaireInt
 
           }
 
-        if (nomSubmit.equals("MODIF_STOCK"))
-        {
-            LoggerUtil.log.info("Modifier tous les produits du stock.");
-            siteController.envoyerMail();
-            String res = "Mail envoyé";
-            form.setValeurChamp("RESULTATS",res);
-
-        }
+//        if (nomSubmit.equals("MODIF_STOCK"))
+//        {
+//
+//
+//        }
 
 
 
@@ -148,6 +147,13 @@ public class GUISite implements FormulaireInt
         {
             String res = siteController.afficherTotalVentesLivrees();
             form.setValeurChamp("RESULTATS", res);
+        }
+
+        if(nomSubmit.equals("ENVOYER_MAIL")){
+            LoggerUtil.log.info("Envoi du rapport des commandes livrées.");
+            siteController.envoyerMail();
+            String res = "Mail envoyé";
+            form.setValeurChamp("RESULTATS",res);
         }
 
         if (nomSubmit.equals("FERMER"))

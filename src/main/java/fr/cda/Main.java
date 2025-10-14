@@ -18,5 +18,3 @@ public class Main {
     }
 }
 
-
-//TODO Modifier Stock

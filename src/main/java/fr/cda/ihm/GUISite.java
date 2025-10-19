@@ -4,6 +4,7 @@ package fr.cda.ihm;
 import fr.cda.controllers.SiteController;
 import fr.cda.util.LoggerUtil;
 
+import javax.swing.*;
 import java.io.IOException;
 
 
@@ -46,6 +47,8 @@ public class GUISite implements FormulaireInt
         form.addLabel("");
         form.addLabel("Envoi du rapport des commandes livrées");
         form.addButton("ENVOYER_MAIL","Envoyer Mail");
+        form.addLabel("Sauvegarde du stock et des commandes sur le FTP.");
+        form.addButton("SAUVEGARDE_FTP","Sauvegarde FTP");
         form.setPosition(20,650);
         form.addButton("FERMER","FERMER");
         form.setPosition(350,0);
@@ -59,7 +62,7 @@ public class GUISite implements FormulaireInt
     }
 
     // Methode appellee quand on clique dans un bouton
-    public void submit(Formulaire form,String nomSubmit) throws IOException {
+    public void submit(Formulaire form,String nomSubmit) throws Exception {
 
         if (nomSubmit.equals("AFF_STOCK"))
             {
@@ -69,10 +72,9 @@ public class GUISite implements FormulaireInt
 
           }
 
+        // TODOModifier Stock
 //        if (nomSubmit.equals("MODIF_STOCK"))
 //        {
-//
-//
 //        }
 
 
@@ -152,8 +154,20 @@ public class GUISite implements FormulaireInt
         if(nomSubmit.equals("ENVOYER_MAIL")){
             LoggerUtil.log.info("Envoi du rapport des commandes livrées.");
             siteController.envoyerMail();
-            String res = "Mail envoyé";
+            String res = "Mail envoyé.";
             form.setValeurChamp("RESULTATS",res);
+
+            // Affiche une modale
+            JOptionPane.showMessageDialog(null, res, "Information", JOptionPane.INFORMATION_MESSAGE);
+        }
+
+        if(nomSubmit.equals("SAUVEGARDE_FTP")){
+            LoggerUtil.log.info("Sauvegarde FTP.");
+            siteController.backupFtpAES();
+            String res = "Sauvegarde sur FTP effectuée.";
+            form.setValeurChamp("RESULTATS",res);
+
+            JOptionPane.showMessageDialog(null, res, "Information", JOptionPane.INFORMATION_MESSAGE);
         }
 
         if (nomSubmit.equals("FERMER"))

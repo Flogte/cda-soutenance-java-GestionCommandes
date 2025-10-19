@@ -13,5 +13,5 @@ public interface FormulaireInt
         @param form Le formulaire dans lequel se trouve le bouton
         @param nom Le nom du bouton qui a �t� utilis�.
      */
-    public void     submit(Formulaire form,String nom) throws IOException;
+    public void     submit(Formulaire form,String nom) throws Exception;
 }

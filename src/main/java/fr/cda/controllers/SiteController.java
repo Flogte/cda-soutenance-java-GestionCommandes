@@ -14,10 +14,15 @@ import fr.cda.models.Commande;
 import fr.cda.models.LigneCommande;
 import fr.cda.models.Produit;
 import fr.cda.models.Site;
+import fr.cda.tasks.TaskBackupFTPenAES;
+import fr.cda.tasks.TaskEnvoyerMail;
+import fr.cda.util.ChiffrementAES;
+import fr.cda.util.Config;
 import fr.cda.util.LoggerUtil;
 
 
 import java.io.*;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
@@ -45,7 +50,7 @@ public class SiteController {
         List<Produit> produits = new ArrayList<>();
         File fichier = new File("data/Produits.txt");
 
-        LoggerUtil.log.info("=== Début du chargement des produits depuis le fichier "+ fichier.getName()+" ===");
+        LoggerUtil.log.info("=== Début du chargement des produits depuis le fichier " + fichier.getName() + " ===");
 
         // Vérification de l’existence du fichier
         if (!fichier.exists()) {
@@ -104,7 +109,7 @@ public class SiteController {
     public void sauvegarderProduitsDansFichier() {
         File fichier = new File("data/Produits.txt");
 
-        LoggerUtil.log.info("=== Début de la savegarde des produits dans le fichier le fichier "+fichier.getName()+ " ===");
+        LoggerUtil.log.info("=== Début de la savegarde des produits dans le fichier le fichier " + fichier.getName() + " ===");
 
         if (!fichier.exists()) {
             LoggerUtil.log.warn("Fichier" + fichier.toString() + "introuvable");
@@ -196,7 +201,7 @@ public class SiteController {
                     LoggerUtil.log.debug("Ligne " + ligneCount + " vide - ignorée");
                     continue;
                 }
-
+                //On découpe chaque ligne en 6 élements
                 String[] elements = ligne.split(";", 6);
                 if (elements.length == 6) {
                     try {
@@ -204,6 +209,7 @@ public class SiteController {
                         String dateCreation = elements[1].trim();
                         String nomClient = elements[2].trim();
 
+                        //Meme procédé pour l'élément à l'index 3 qui contient lui-même deux éléments (refProduitCommande et quantiteProduitCommande)
                         String[] refEtQuantiteProduit = elements[3].trim().split("=");
                         String refProduitCommande = refEtQuantiteProduit[0].trim();
                         int quantiteProduitCommande = Integer.parseInt(refEtQuantiteProduit[1].trim());
@@ -250,10 +256,10 @@ public class SiteController {
                             }
                             commandesAjoutees++;
 
-                            LoggerUtil.log.debug("Nouvelle commande ajoutée : " + numCommande + " (" + nomClient + ")");
+                            LoggerUtil.log.info("Nouvelle commande ajoutée : " + numCommande + " (" + nomClient + ")");
                         } else {
                             commandeExistante.getLignesCommandes().add(ligneCommande);
-                            LoggerUtil.log.debug("Ligne ajoutée à la commande existante " + numCommande + " : " + refProduitCommande + "=" + quantiteProduitCommande);
+                            LoggerUtil.log.info("Ligne ajoutée à la commande existante " + numCommande + " : " + refProduitCommande + "=" + quantiteProduitCommande);
                         }
 
                         LoggerUtil.log.info("Commande " + numCommande + " : " + refProduitCommande + "=" + quantiteProduitCommande);
@@ -516,71 +522,103 @@ public class SiteController {
     }
 
     public String afficherTotalVentesLivrees() {
-        LoggerUtil.log.info("=== Affichage du total des ventes livrées ===");
+        LoggerUtil.log.info("=== Début du calcul et affichage du total des ventes livrées ===");
 
-        double total = calculTotalVentesLivrees();
-        String affichage = "Le total des ventes livrées est : " + total + " €";
+        List<Commande> commandes = site.getListeCommande();
+        if (commandes == null || commandes.isEmpty()) {
+            LoggerUtil.log.warn("Aucune commande enregistrée — total ventes = 0 €.");
+            return "Aucune commande enregistrée.";
+        }
 
-        LoggerUtil.log.info(String.format("Total des ventes livrées : %.2f €", total));
-        LoggerUtil.log.debug("Message généré : " + affichage);
+        StringBuilder rapport = new StringBuilder();
+        rapport.append("=== RAPPORT DES VENTES LIVRÉES ===\n");
 
-        return affichage;
+        double totalGlobal = 0;
+        int nbCommandesLivrees = 0;
+        int nbCommandesIgnorees = 0;
+
+        for (Commande c : commandes) {
+            if (!c.getEstLivree()) {
+                nbCommandesIgnorees++;
+                rapport.append(String.format("Commande %d (%s) ignorée (non livrée)\n",
+                        c.getNumCommande(), c.getNomClient()));
+                continue;
+            }
+
+            nbCommandesLivrees++;
+            double totalCommande = 0;
+            rapport.append(String.format("\nCommande %d (%s) :\n",
+                    c.getNumCommande(), c.getNomClient()));
+
+            for (LigneCommande l : c.getLignesCommandes()) {
+                double totalLigne = l.getQuantiteCommande() * l.getProduitCommande().getPrix();
+                totalCommande += totalLigne;
+
+                rapport.append(String.format("   - %s x %d = %.2f €\n",
+                        l.getProduitCommande().getRef(),
+                        l.getQuantiteCommande(),
+                        totalLigne));
+            }
+
+            rapport.append(String.format("   => Total commande : %.2f €\n", totalCommande));
+            totalGlobal += totalCommande;
+        }
+
+        rapport.append("\n-----------------------------------\n");
+        rapport.append(String.format("TOTAL GLOBAL : %.2f €\n", totalGlobal));
+        rapport.append(String.format("%d commande(s) livrée(s), %d ignorée(s)\n",
+                nbCommandesLivrees, nbCommandesIgnorees));
+        rapport.append("===================================");
+
+        LoggerUtil.log.info(String.format(
+                "Ventes livrées calculées : %.2f € (%d livrées, %d ignorées)",
+                totalGlobal, nbCommandesLivrees, nbCommandesIgnorees));
+
+        return rapport.toString();
+    }
+
+    public Path genererFichierRapportVentesLivrees() {
+        LoggerUtil.log.info("=== Génération du fichier des ventes livrées ===");
+
+        String rapport = afficherTotalVentesLivrees();  // Ton affichage texte complet
+        Path cheminFichier = Paths.get("data/CommandesLivrees.txt");
+
+        try {
+            Files.writeString(cheminFichier, rapport, StandardCharsets.UTF_8);
+            LoggerUtil.log.info("Fichier rapport écrit : " + cheminFichier.toAbsolutePath());
+        } catch (IOException e) {
+            LoggerUtil.log.error("Erreur lors de l’écriture du fichier de rapport : " + e.getMessage(), e);
+        }
+
+        return cheminFichier;
     }
 
     public void envoyerMail() {
-        LoggerUtil.log.info("=== Début de l'envoi de l'e-mail avec pièce jointe ===");
-        try {
-            // 🔑 Configuration API
-            TransactionalEmailsApi apiInstance = new TransactionalEmailsApi(Configuration.getDefaultApiClient());
-            ApiKeyAuth apiKey = (ApiKeyAuth) Configuration.getDefaultApiClient().getAuthentication("api-key");
-            apiKey.setApiKey("REDACTED_API_KEY");  // Ta clé API Brevo
-            LoggerUtil.log.debug("Clé API Brevo configurée.");
-            // 📩 Préparer le fichier à joindre
-
-            Path pathFichier = Paths.get("data/CommandesLivrees.txt");
-            if (!Files.exists(pathFichier)) {
-                LoggerUtil.log.error("Fichier à joindre introuvable : " + pathFichier.toAbsolutePath());
-                return;
-            }
-            byte[] fileContent = Files.readAllBytes(Paths.get("data/CommandesLivrees.txt"));
-            SendSmtpEmailAttachment attachment = new SendSmtpEmailAttachment();
-            attachment.setName("CommandesLivrees.txt");
-            attachment.setContent(fileContent);
-            LoggerUtil.log.debug("Fichier joint : " + attachment.getName() + " (" + fileContent.length + " octets)");
-
-            // 📨 Préparer l’e-mail
-            SendSmtpEmailSender sender = new SendSmtpEmailSender();
-            sender.setName("Mon Application");
-            sender.setEmail("darksideofmine@hotmail.com");
-
-            SendSmtpEmailTo recipient = new SendSmtpEmailTo();
-            recipient.setEmail("florian.gerinte@gmail.com");
-            recipient.setName("Destinataire Test");
-
-            SendSmtpEmail sendSmtpEmail = new SendSmtpEmail();
-            sendSmtpEmail.setSender(sender);
-            sendSmtpEmail.setTo(Arrays.asList(recipient));
-            sendSmtpEmail.setSubject("🚀 Etat des commandes avec pièce jointe");
-            sendSmtpEmail.setHtmlContent(
-                    "<h1>Bonjour!</h1>" +
-                            "<p>Veuillez trouver ci-joint le fichier des commandes livrées.</p>"
-            );
-            sendSmtpEmail.setAttachment(Arrays.asList(attachment));
-
-            // Envoi
-            LoggerUtil.log.info("Envoi de l'e-mail à " + recipient.getEmail() + "...");
-            apiInstance.sendTransacEmail(sendSmtpEmail);
-            LoggerUtil.log.info("E-mail envoyé avec succès à " + recipient.getEmail());
-        } catch (ApiException e) {
-            LoggerUtil.log.error("Erreur API Brevo : " + e.getResponseBody(), e);
-        } catch (IOException e) {
-            LoggerUtil.log.error("Erreur de lecture du fichier joint : " + e.getMessage(), e);
-        } catch (Exception e) {
-            LoggerUtil.log.error("Erreur inattendue lors de l'envoi de l'e-mail : " + e.getMessage(), e);
-        } finally {
-            LoggerUtil.log.info("=== Fin du processus d'envoi de l'e-mail ===");
+        Path cheminFichier = genererFichierRapportVentesLivrees();
+        Thread t = new Thread(new TaskEnvoyerMail(cheminFichier));
+        t.start();
     }
-}}
 
+    public void backupFtpAES() throws Exception {
+        File fichierProduits = new File(Config.getProduitsFile());
+        File fichierCommandes = new File(Config.getCommandesFile());
+        File fichierProduitsAES = new File(Config.getProduitsAESFile());
+        File fichierCommandesAES = new File(Config.getCommandesAESFile());
+        try {
+            ChiffrementAES.chiffrerFichier(fichierProduits, fichierProduitsAES, Config.getAesPassword());
+            ChiffrementAES.chiffrerFichier(fichierCommandes, fichierCommandesAES,Config.getAesPassword() );
+
+
+            Thread t1 = new Thread(new TaskBackupFTPenAES(fichierProduitsAES));
+            t1.start();
+
+            Thread t2 = new Thread(new TaskBackupFTPenAES(fichierCommandesAES));
+            t2.start();
+        }catch (Exception e) {
+            e.printStackTrace();
+        }
+
+    }
+}
 
 

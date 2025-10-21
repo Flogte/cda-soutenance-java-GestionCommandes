@@ -25,7 +25,7 @@ public class GUIModifierCommande implements FormulaireInt {
 
         // Creation du formulaire
         Formulaire form = new Formulaire("Site de vente",this,400,300);
-
+        form.setPosition(20,10);
         List<LigneCommande> listeLigneCommande = new ArrayList<>();
         listeLigneCommande = c.getLignesCommandes();
         for (LigneCommande l : listeLigneCommande){

@@ -1,14 +1,5 @@
 package fr.cda.controllers;
 
-import brevo.ApiClient;
-import brevo.ApiException;
-import brevo.Configuration;
-import brevo.auth.ApiKeyAuth;
-import brevoApi.TransactionalEmailsApi;
-import brevoModel.SendSmtpEmail;
-import brevoModel.SendSmtpEmailAttachment;
-import brevoModel.SendSmtpEmailSender;
-import brevoModel.SendSmtpEmailTo;
 import fr.cda.factory.CommandeFactory;
 import fr.cda.models.Commande;
 import fr.cda.models.LigneCommande;
@@ -19,15 +10,12 @@ import fr.cda.tasks.TaskEnvoyerMail;
 import fr.cda.util.ChiffrementAES;
 import fr.cda.util.Config;
 import fr.cda.util.LoggerUtil;
-
-
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.time.LocalDate;
-
 import java.time.LocalDateTime;
 import java.util.*;
 
@@ -71,7 +59,6 @@ public class SiteController {
 
                 // Ignorer les lignes vides
                 if (ligne.isBlank()) {
-                    LoggerUtil.log.debug("Ligne " + ligneCount + " vide - ignorée");
                     continue;
                 }
 
@@ -87,7 +74,6 @@ public class SiteController {
                         produits.add(p);
                         produitsAjoutes++;
 
-                        LoggerUtil.log.debug("Produit ajouté : " + p);
                     } catch (NumberFormatException e) {
                         LoggerUtil.log.warn("Erreur de format numérique à la ligne " + ligneCount + " : " + ligne);
                     }
@@ -95,15 +81,12 @@ public class SiteController {
                     LoggerUtil.log.warn("Ligne mal formatée (" + ligneCount + ") : " + ligne);
                 }
             }
-
-            LoggerUtil.log.info("Lecture terminée : " + produitsAjoutes + " produits chargés sur " + ligneCount + " lignes.");
         } catch (IOException e) {
             LoggerUtil.log.error("Erreur de lecture du fichier : " + e.getMessage(), e);
         }
 
         site.setListeProduitEnStock(produits);
         LoggerUtil.log.info("Liste des produits mise à jour dans le site (" + produits.size() + " produits).");
-        LoggerUtil.log.info("=== Fin du chargement des produits ===");
     }
 
     public void sauvegarderProduitsDansFichier() {
@@ -137,11 +120,8 @@ public class SiteController {
 
     public String afficherStockProduits() {
         List<Produit> produits = site.getListeProduitEnStock();
-        LoggerUtil.log.info("Affichage du stock demandé à " + LocalDateTime.now());
         if (produits == null || produits.isEmpty()) {
-            LoggerUtil.log.info("Aucun produit en stock à " + LocalDateTime.now());
             return "Aucun produit en stock.";
-
         }
 
         int largeurRef = 12;
@@ -170,10 +150,8 @@ public class SiteController {
 
         sb.append(separateur);
         LoggerUtil.log.info(produits.size() + " produits affichés.");
-        LoggerUtil.log.info(sb.toString());
         return sb.toString();
     }
-
 
     public void chargerBonsDeCommandeDepuisFichier() {
         List<Commande> listeCommandes = new ArrayList<>();
@@ -256,14 +234,8 @@ public class SiteController {
                             }
                             commandesAjoutees++;
 
-                            LoggerUtil.log.info("Nouvelle commande ajoutée : " + numCommande + " (" + nomClient + ")");
                         } else {
-                            commandeExistante.getLignesCommandes().add(ligneCommande);
-                            LoggerUtil.log.info("Ligne ajoutée à la commande existante " + numCommande + " : " + refProduitCommande + "=" + quantiteProduitCommande);
-                        }
-
-                        LoggerUtil.log.info("Commande " + numCommande + " : " + refProduitCommande + "=" + quantiteProduitCommande);
-
+                            commandeExistante.getLignesCommandes().add(ligneCommande); }
                     } catch (NumberFormatException e) {
                         LoggerUtil.log.warn("Erreur de format numérique à la ligne " + ligneCount + " : " + ligne);
                     }
@@ -294,14 +266,12 @@ public class SiteController {
             List<Commande> commandes = getSite().getListeCommande();
 
             if (commandes == null || commandes.isEmpty()) {
-                LoggerUtil.log.warn("Aucune commande à sauvegarder.");
             } else {
                 LoggerUtil.log.debug(commandes.size() + " commande(s) à traiter.");
             }
 
             for (Commande c : commandes) {
                 commandesSauvegardees++;
-                LoggerUtil.log.debug("Sauvegarde de la commande n°" + c.getNumCommande() + " (" + c.getNomClient() + ")");
 
                 for (LigneCommande l : c.getLignesCommandes()) {
                     String ref = l.getProduitCommande().getRef();
@@ -320,8 +290,6 @@ public class SiteController {
                     bw.write(ligneTexte);
                     bw.newLine();
                     lignesEcrites++;
-
-                    LoggerUtil.log.debug("Ligne écrite : " + ligneTexte);
                 }
             }
 
@@ -352,36 +320,26 @@ public class SiteController {
     }
 
     public String afficherUneCommande(int ref) {
-        LoggerUtil.log.info("=== Affichage de la commande n°" + ref + " ===");
 
         Commande commandeRecherchee = site.trouverCommandeParId(ref);
         if (commandeRecherchee == null) {
-            LoggerUtil.log.warn("Commande n°" + ref + " introuvable.");
             return "Commande introuvable.";
         }
 
-        LoggerUtil.log.debug("Commande trouvée : " + commandeRecherchee);
-        LoggerUtil.log.info("Affichage terminé pour la commande n°" + ref);
         return commandeRecherchee.toString();
     }
 
     public boolean existeCommande(int ref) {
-        LoggerUtil.log.debug("Vérification de l'existence de la commande n°" + ref);
-
         List<Commande> commandes = site.getListeCommande();
         if (commandes == null || commandes.isEmpty()) {
-            LoggerUtil.log.warn("La liste des commandes est vide.");
             return false;
         }
 
         for (Commande c : commandes) {
             if (ref == c.getNumCommande()) {
-                LoggerUtil.log.debug("Commande n°" + ref + " trouvée.");
                 return true;
             }
         }
-
-        LoggerUtil.log.warn("Commande n°" + ref + " inexistante.");
         return false;
     }
 
@@ -460,22 +418,15 @@ public class SiteController {
 
         Commande commande = site.trouverCommandeParId(numCommande);
         if (commande == null) {
-            LoggerUtil.log.warn("Commande n°" + numCommande + " introuvable — modification impossible.");
             return false;
         }
-
         if (commande.getEstLivree()) {
-            LoggerUtil.log.info("Commande n°" + numCommande + " déjà livrée — non modifiable.");
             return false;
         }
-
-        LoggerUtil.log.debug("Commande n°" + numCommande + " est encore modifiable.");
         return true;
     }
 
     public double calculTotalVentesLivrees() {
-        LoggerUtil.log.info("=== Début du calcul du total des ventes livrées ===");
-
         List<Commande> listeCommandes = site.getListeCommande();
         double totalVentes = 0;
 
@@ -516,20 +467,16 @@ public class SiteController {
                 String.format("Calcul terminé : %.2f € total, %d commande(s) comptabilisée(s), %d ignorée(s).",
                         totalVentes, commandesComptabilisees, commandesIgnorees)
         );
-        LoggerUtil.log.info("=== Fin du calcul du total des ventes livrées ===");
 
         return totalVentes;
     }
 
     public String afficherTotalVentesLivrees() {
-        LoggerUtil.log.info("=== Début du calcul et affichage du total des ventes livrées ===");
 
         List<Commande> commandes = site.getListeCommande();
         if (commandes == null || commandes.isEmpty()) {
-            LoggerUtil.log.warn("Aucune commande enregistrée — total ventes = 0 €.");
             return "Aucune commande enregistrée.";
         }
-
         StringBuilder rapport = new StringBuilder();
         rapport.append("=== RAPPORT DES VENTES LIVRÉES ===\n");
 
@@ -544,7 +491,6 @@ public class SiteController {
                         c.getNumCommande(), c.getNomClient()));
                 continue;
             }
-
             nbCommandesLivrees++;
             double totalCommande = 0;
             rapport.append(String.format("\nCommande %d (%s) :\n",
@@ -559,7 +505,6 @@ public class SiteController {
                         l.getQuantiteCommande(),
                         totalLigne));
             }
-
             rapport.append(String.format("   => Total commande : %.2f €\n", totalCommande));
             totalGlobal += totalCommande;
         }
@@ -607,11 +552,8 @@ public class SiteController {
         try {
             ChiffrementAES.chiffrerFichier(fichierProduits, fichierProduitsAES, Config.getAesPassword());
             ChiffrementAES.chiffrerFichier(fichierCommandes, fichierCommandesAES,Config.getAesPassword() );
-
-
             Thread t1 = new Thread(new TaskBackupFTPenAES(fichierProduitsAES));
             t1.start();
-
             Thread t2 = new Thread(new TaskBackupFTPenAES(fichierCommandesAES));
             t2.start();
         }catch (Exception e) {

@@ -136,6 +136,7 @@ public class Commande {
             // Total commande avec point décimal
             sb.append(String.format(Locale.US, "%" + (largeurRef + largeurNom + largeurPrix + largeurQte + 15) + "s %.2f €%n",
                     "TOTAL COMMANDE :", totalCommande));
+            //TODO afficher produits manquants SI etat commande NON livree
         }
 
         return sb.toString();

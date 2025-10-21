@@ -31,7 +31,7 @@ public class GUISite implements FormulaireInt
         form.setPosition(20,10);
         form.addLabel("Afficher/modifier les produits du stock");
         form.addButton("AFF_STOCK","Afficher stock");
-//        form.addButton("MODIF_STOCK","Modifier stock");
+        form.addButton("MODIF_STOCK","Modifier stock");
         form.addLabel("");
         form.addLabel("Afficher tous les bons de commande");
         form.addButton("AFF_COMMANDES","Afficher commandes");
@@ -72,10 +72,12 @@ public class GUISite implements FormulaireInt
 
           }
 
-        // TODOModifier Stock
-//        if (nomSubmit.equals("MODIF_STOCK"))
-//        {
-//        }
+         //TODOModifier Stock
+        if (nomSubmit.equals("MODIF_STOCK"))
+        {
+            GUIModifierStock guiModifierStock = new GUIModifierStock(siteController);
+            form.setValeurChamp("RESULTATS","");
+        }
 
 
 
@@ -169,6 +171,12 @@ public class GUISite implements FormulaireInt
 
             JOptionPane.showMessageDialog(null, res, "Information", JOptionPane.INFORMATION_MESSAGE);
         }
+
+        if (nomSubmit.equals("VALIDER"))
+        {
+            form.fermer();
+        }
+
 
         if (nomSubmit.equals("FERMER"))
             {

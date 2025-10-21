@@ -2896,3 +2896,642 @@ STOCK DU 2025-10-19
 [INFO ] 2025-10-19 18:25:47.377 [Thread-5] LoggerUtil - Sauvegarde sur FTP du fichier : Commandes.aes Ok !
 [INFO ] 2025-10-19 18:25:47.421 [Thread-5] LoggerUtil - Déconnexion FTP réussie.
 [INFO ] 2025-10-19 18:25:47.421 [Thread-5] LoggerUtil - Sauvegarde FTP réussie.
+[INFO ] 2025-10-21 14:46:34.434 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:46:34.492 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:46:34.493 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[DEBUG] 2025-10-21 14:46:34.523 [main] LoggerUtil - Produit ajouté : | LIVRE-1      | Les Miserables de Victor Hugo                           |       8.50 |          0 |
+
+[DEBUG] 2025-10-21 14:46:34.524 [main] LoggerUtil - Ligne 2 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.524 [main] LoggerUtil - Produit ajouté : | LIVRE-2      | La Peste de Albert Camus                                |       8.50 |         15 |
+
+[DEBUG] 2025-10-21 14:46:34.524 [main] LoggerUtil - Ligne 4 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.524 [main] LoggerUtil - Produit ajouté : | VETEMENT-1   | Pantalon bleu taille 44 homme                           |      12.00 |          3 |
+
+[DEBUG] 2025-10-21 14:46:34.525 [main] LoggerUtil - Ligne 6 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.525 [main] LoggerUtil - Produit ajouté : | VETEMENT-2   | Pantalon jean femme 48                                  |      23.00 |          4 |
+
+[DEBUG] 2025-10-21 14:46:34.525 [main] LoggerUtil - Ligne 8 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.525 [main] LoggerUtil - Produit ajouté : | VETEMENT-3   | T-shirt rose femme 52                                   |      30.00 |          6 |
+
+[DEBUG] 2025-10-21 14:46:34.525 [main] LoggerUtil - Ligne 10 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.526 [main] LoggerUtil - Produit ajouté : | LIVRE-3      | Le Père Goriot de Honoré de Balzac                      |      11.00 |         15 |
+
+[DEBUG] 2025-10-21 14:46:34.526 [main] LoggerUtil - Ligne 12 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.526 [main] LoggerUtil - Produit ajouté : | LIVRE-4      | L'étranger de Albert Camus                              |      11.00 |          5 |
+
+[DEBUG] 2025-10-21 14:46:34.527 [main] LoggerUtil - Ligne 14 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.527 [main] LoggerUtil - Produit ajouté : | LIVRE-5      | Voyage au bout de la nuit de Louis-ferdinand Céline     |      11.00 |          3 |
+
+[DEBUG] 2025-10-21 14:46:34.527 [main] LoggerUtil - Ligne 16 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.528 [main] LoggerUtil - Produit ajouté : | BD-1         | Tintin au Tibet                                         |      11.50 |          2 |
+
+[DEBUG] 2025-10-21 14:46:34.528 [main] LoggerUtil - Ligne 18 vide - ignorée
+[DEBUG] 2025-10-21 14:46:34.528 [main] LoggerUtil - Produit ajouté : | BD-2         | Spirou et Fantasio                                      |      11.50 |          2 |
+
+[DEBUG] 2025-10-21 14:46:34.528 [main] LoggerUtil - Ligne 20 vide - ignorée
+[INFO ] 2025-10-21 14:46:34.530 [main] LoggerUtil - Lecture terminée : 10 produits chargés sur 20 lignes.
+[INFO ] 2025-10-21 14:46:34.531 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:46:34.531 [main] LoggerUtil - === Fin du chargement des produits ===
+[INFO ] 2025-10-21 14:46:34.531 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:46:34.531 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[DEBUG] 2025-10-21 14:46:34.545 [main] LoggerUtil - Vérification de l'existence de la commande n°1
+[WARN ] 2025-10-21 14:46:34.545 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:46:34.563 [main] LoggerUtil - Nouvelle commande ajoutée : 1 (Macron Brigitte)
+[INFO ] 2025-10-21 14:46:34.567 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-21 14:46:34.567 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:46:34.567 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:46:34.567 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : VETEMENT-1=4
+[INFO ] 2025-10-21 14:46:34.567 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[DEBUG] 2025-10-21 14:46:34.568 [main] LoggerUtil - Vérification de l'existence de la commande n°2
+[WARN ] 2025-10-21 14:46:34.568 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:46:34.568 [main] LoggerUtil - Nouvelle commande ajoutée : 2 (Chirac Bernadette)
+[INFO ] 2025-10-21 14:46:34.568 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-21 14:46:34.568 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:46:34.568 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:46:34.568 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : LIVRE-3=7
+[INFO ] 2025-10-21 14:46:34.568 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[DEBUG] 2025-10-21 14:46:34.569 [main] LoggerUtil - Vérification de l'existence de la commande n°3
+[WARN ] 2025-10-21 14:46:34.569 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:46:34.569 [main] LoggerUtil - Nouvelle commande ajoutée : 3 (Martin Jacques)
+[INFO ] 2025-10-21 14:46:34.569 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[DEBUG] 2025-10-21 14:46:34.569 [main] LoggerUtil - Vérification de l'existence de la commande n°4
+[WARN ] 2025-10-21 14:46:34.569 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:46:34.569 [main] LoggerUtil - Nouvelle commande ajoutée : 4 (Bruni Carla)
+[INFO ] 2025-10-21 14:46:34.569 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[DEBUG] 2025-10-21 14:46:34.569 [main] LoggerUtil - Vérification de l'existence de la commande n°5
+[WARN ] 2025-10-21 14:46:34.569 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:46:34.570 [main] LoggerUtil - Nouvelle commande ajoutée : 5 (Gerinte Florian)
+[INFO ] 2025-10-21 14:46:34.570 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-21 14:46:34.570 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:46:34.570 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:46:34.570 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:46:38.446 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 14:46:38.447 [AWT-EventQueue-0] LoggerUtil - Affichage du stock demandé à 2025-10-21T14:46:38.447416600
+[INFO ] 2025-10-21 14:46:38.451 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 14:46:38.452 [AWT-EventQueue-0] LoggerUtil - ====================================================================================================
+STOCK DU 2025-10-21
+====================================================================================================
++--------------+---------------------------------------------------------+------------+------------+
+| Référence    | Nom                                                     | Prix (€)   | Quantité   |
++--------------+---------------------------------------------------------+------------+------------+
+| LIVRE-1      | Les Miserables de Victor Hugo                           |       8.50 |          0 |
+| LIVRE-2      | La Peste de Albert Camus                                |       8.50 |         15 |
+| VETEMENT-1   | Pantalon bleu taille 44 homme                           |      12.00 |          3 |
+| VETEMENT-2   | Pantalon jean femme 48                                  |      23.00 |          4 |
+| VETEMENT-3   | T-shirt rose femme 52                                   |      30.00 |          6 |
+| LIVRE-3      | Le Père Goriot de Honoré de Balzac                      |      11.00 |         15 |
+| LIVRE-4      | L'étranger de Albert Camus                              |      11.00 |          5 |
+| LIVRE-5      | Voyage au bout de la nuit de Louis-ferdinand Céline     |      11.00 |          3 |
+| BD-1         | Tintin au Tibet                                         |      11.50 |          2 |
+| BD-2         | Spirou et Fantasio                                      |      11.50 |          2 |
++--------------+---------------------------------------------------------+------------+------------+
+
+[INFO ] 2025-10-21 14:46:43.058 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 14:48:13.126 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:48:13.162 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:48:13.162 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[DEBUG] 2025-10-21 14:48:13.173 [main] LoggerUtil - Produit ajouté : | LIVRE-1      | Les Miserables de Victor Hugo                           |       8.50 |          0 |
+
+[DEBUG] 2025-10-21 14:48:13.173 [main] LoggerUtil - Produit ajouté : | LIVRE-2      | La Peste de Albert Camus                                |       8.50 |         15 |
+
+[DEBUG] 2025-10-21 14:48:13.173 [main] LoggerUtil - Produit ajouté : | VETEMENT-1   | Pantalon bleu taille 44 homme                           |      12.00 |          3 |
+
+[DEBUG] 2025-10-21 14:48:13.174 [main] LoggerUtil - Produit ajouté : | VETEMENT-2   | Pantalon jean femme 48                                  |      23.00 |          4 |
+
+[DEBUG] 2025-10-21 14:48:13.174 [main] LoggerUtil - Produit ajouté : | VETEMENT-3   | T-shirt rose femme 52                                   |      30.00 |          6 |
+
+[DEBUG] 2025-10-21 14:48:13.174 [main] LoggerUtil - Produit ajouté : | LIVRE-3      | Le Père Goriot de Honoré de Balzac                      |      11.00 |         15 |
+
+[DEBUG] 2025-10-21 14:48:13.174 [main] LoggerUtil - Produit ajouté : | LIVRE-4      | L'étranger de Albert Camus                              |      11.00 |          5 |
+
+[DEBUG] 2025-10-21 14:48:13.174 [main] LoggerUtil - Produit ajouté : | LIVRE-5      | Voyage au bout de la nuit de Louis-ferdinand Céline     |      11.00 |          3 |
+
+[DEBUG] 2025-10-21 14:48:13.174 [main] LoggerUtil - Produit ajouté : | BD-1         | Tintin au Tibet                                         |      11.50 |          2 |
+
+[DEBUG] 2025-10-21 14:48:13.175 [main] LoggerUtil - Produit ajouté : | BD-2         | Spirou et Fantasio                                      |      11.50 |          2 |
+
+[INFO ] 2025-10-21 14:48:13.175 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:48:13.176 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:48:13.176 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[DEBUG] 2025-10-21 14:48:13.177 [main] LoggerUtil - Vérification de l'existence de la commande n°1
+[WARN ] 2025-10-21 14:48:13.177 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:48:13.181 [main] LoggerUtil - Nouvelle commande ajoutée : 1 (Macron Brigitte)
+[INFO ] 2025-10-21 14:48:13.184 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-21 14:48:13.184 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:48:13.184 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:48:13.185 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : VETEMENT-1=4
+[INFO ] 2025-10-21 14:48:13.185 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[DEBUG] 2025-10-21 14:48:13.185 [main] LoggerUtil - Vérification de l'existence de la commande n°2
+[WARN ] 2025-10-21 14:48:13.185 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:48:13.185 [main] LoggerUtil - Nouvelle commande ajoutée : 2 (Chirac Bernadette)
+[INFO ] 2025-10-21 14:48:13.185 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-21 14:48:13.186 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:48:13.186 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:48:13.186 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : LIVRE-3=7
+[INFO ] 2025-10-21 14:48:13.186 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[DEBUG] 2025-10-21 14:48:13.186 [main] LoggerUtil - Vérification de l'existence de la commande n°3
+[WARN ] 2025-10-21 14:48:13.186 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:48:13.187 [main] LoggerUtil - Nouvelle commande ajoutée : 3 (Martin Jacques)
+[INFO ] 2025-10-21 14:48:13.187 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[DEBUG] 2025-10-21 14:48:13.187 [main] LoggerUtil - Vérification de l'existence de la commande n°4
+[WARN ] 2025-10-21 14:48:13.187 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:48:13.187 [main] LoggerUtil - Nouvelle commande ajoutée : 4 (Bruni Carla)
+[INFO ] 2025-10-21 14:48:13.187 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[DEBUG] 2025-10-21 14:48:13.187 [main] LoggerUtil - Vérification de l'existence de la commande n°5
+[WARN ] 2025-10-21 14:48:13.188 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:48:13.188 [main] LoggerUtil - Nouvelle commande ajoutée : 5 (Gerinte Florian)
+[INFO ] 2025-10-21 14:48:13.188 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-21 14:48:13.189 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:48:13.190 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:48:13.190 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:49:29.626 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:49:29.657 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:49:29.657 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[DEBUG] 2025-10-21 14:49:29.671 [main] LoggerUtil - Produit ajouté : | LIVRE-1      | Les Miserables de Victor Hugo                           |       8.50 |          0 |
+
+[DEBUG] 2025-10-21 14:49:29.671 [main] LoggerUtil - Produit ajouté : | LIVRE-2      | La Peste de Albert Camus                                |       8.50 |         15 |
+
+[DEBUG] 2025-10-21 14:49:29.671 [main] LoggerUtil - Produit ajouté : | VETEMENT-1   | Pantalon bleu taille 44 homme                           |      12.00 |          3 |
+
+[DEBUG] 2025-10-21 14:49:29.671 [main] LoggerUtil - Produit ajouté : | VETEMENT-2   | Pantalon jean femme 48                                  |      23.00 |          4 |
+
+[DEBUG] 2025-10-21 14:49:29.672 [main] LoggerUtil - Produit ajouté : | VETEMENT-3   | T-shirt rose femme 52                                   |      30.00 |          6 |
+
+[DEBUG] 2025-10-21 14:49:29.672 [main] LoggerUtil - Produit ajouté : | LIVRE-3      | Le Père Goriot de Honoré de Balzac                      |      11.00 |         15 |
+
+[DEBUG] 2025-10-21 14:49:29.672 [main] LoggerUtil - Produit ajouté : | LIVRE-4      | L'étranger de Albert Camus                              |      11.00 |          5 |
+
+[DEBUG] 2025-10-21 14:49:29.672 [main] LoggerUtil - Produit ajouté : | LIVRE-5      | Voyage au bout de la nuit de Louis-ferdinand Céline     |      11.00 |          3 |
+
+[DEBUG] 2025-10-21 14:49:29.672 [main] LoggerUtil - Produit ajouté : | BD-1         | Tintin au Tibet                                         |      11.50 |          2 |
+
+[DEBUG] 2025-10-21 14:49:29.672 [main] LoggerUtil - Produit ajouté : | BD-2         | Spirou et Fantasio                                      |      11.50 |          2 |
+
+[INFO ] 2025-10-21 14:49:29.673 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:49:29.674 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:49:29.674 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[DEBUG] 2025-10-21 14:49:29.675 [main] LoggerUtil - Vérification de l'existence de la commande n°1
+[WARN ] 2025-10-21 14:49:29.675 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:49:29.680 [main] LoggerUtil - Nouvelle commande ajoutée : 1 (Macron Brigitte)
+[INFO ] 2025-10-21 14:49:29.683 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-21 14:49:29.684 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:49:29.684 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:49:29.684 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : VETEMENT-1=4
+[INFO ] 2025-10-21 14:49:29.684 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[DEBUG] 2025-10-21 14:49:29.684 [main] LoggerUtil - Vérification de l'existence de la commande n°2
+[WARN ] 2025-10-21 14:49:29.684 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Nouvelle commande ajoutée : 2 (Chirac Bernadette)
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : LIVRE-3=7
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[DEBUG] 2025-10-21 14:49:29.685 [main] LoggerUtil - Vérification de l'existence de la commande n°3
+[WARN ] 2025-10-21 14:49:29.685 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Nouvelle commande ajoutée : 3 (Martin Jacques)
+[INFO ] 2025-10-21 14:49:29.685 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[DEBUG] 2025-10-21 14:49:29.686 [main] LoggerUtil - Vérification de l'existence de la commande n°4
+[WARN ] 2025-10-21 14:49:29.686 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:49:29.686 [main] LoggerUtil - Nouvelle commande ajoutée : 4 (Bruni Carla)
+[INFO ] 2025-10-21 14:49:29.686 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[DEBUG] 2025-10-21 14:49:29.686 [main] LoggerUtil - Vérification de l'existence de la commande n°5
+[WARN ] 2025-10-21 14:49:29.686 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:49:29.686 [main] LoggerUtil - Nouvelle commande ajoutée : 5 (Gerinte Florian)
+[INFO ] 2025-10-21 14:49:29.686 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-21 14:49:29.687 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:49:29.688 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:49:29.688 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:50:53.701 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:50:53.731 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:50:53.731 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 14:50:53.733 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:50:53.733 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:50:53.734 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[DEBUG] 2025-10-21 14:50:53.734 [main] LoggerUtil - Vérification de l'existence de la commande n°1
+[WARN ] 2025-10-21 14:50:53.734 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:50:53.740 [main] LoggerUtil - Nouvelle commande ajoutée : 1 (Macron Brigitte)
+[INFO ] 2025-10-21 14:50:53.743 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-21 14:50:53.744 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:50:53.744 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:50:53.744 [main] LoggerUtil - Ligne ajoutée à la commande existante 1 : VETEMENT-1=4
+[INFO ] 2025-10-21 14:50:53.744 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[DEBUG] 2025-10-21 14:50:53.744 [main] LoggerUtil - Vérification de l'existence de la commande n°2
+[WARN ] 2025-10-21 14:50:53.744 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:50:53.745 [main] LoggerUtil - Nouvelle commande ajoutée : 2 (Chirac Bernadette)
+[INFO ] 2025-10-21 14:50:53.745 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-21 14:50:53.745 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:50:53.745 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:50:53.745 [main] LoggerUtil - Ligne ajoutée à la commande existante 2 : LIVRE-3=7
+[INFO ] 2025-10-21 14:50:53.745 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[DEBUG] 2025-10-21 14:50:53.745 [main] LoggerUtil - Vérification de l'existence de la commande n°3
+[WARN ] 2025-10-21 14:50:53.746 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:50:53.746 [main] LoggerUtil - Nouvelle commande ajoutée : 3 (Martin Jacques)
+[INFO ] 2025-10-21 14:50:53.746 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[DEBUG] 2025-10-21 14:50:53.746 [main] LoggerUtil - Vérification de l'existence de la commande n°4
+[WARN ] 2025-10-21 14:50:53.746 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:50:53.746 [main] LoggerUtil - Nouvelle commande ajoutée : 4 (Bruni Carla)
+[INFO ] 2025-10-21 14:50:53.746 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[DEBUG] 2025-10-21 14:50:53.746 [main] LoggerUtil - Vérification de l'existence de la commande n°5
+[WARN ] 2025-10-21 14:50:53.747 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:50:53.747 [main] LoggerUtil - Nouvelle commande ajoutée : 5 (Gerinte Florian)
+[INFO ] 2025-10-21 14:50:53.747 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-21 14:50:53.748 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:50:53.748 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:50:53.748 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:52:29.622 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:52:29.655 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:52:29.655 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 14:52:29.658 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:52:29.659 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:52:29.659 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[DEBUG] 2025-10-21 14:52:29.660 [main] LoggerUtil - Vérification de l'existence de la commande n°1
+[WARN ] 2025-10-21 14:52:29.660 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:52:29.667 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-21 14:52:29.667 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:52:29.667 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[DEBUG] 2025-10-21 14:52:29.667 [main] LoggerUtil - Vérification de l'existence de la commande n°2
+[WARN ] 2025-10-21 14:52:29.667 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:52:29.668 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-21 14:52:29.668 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:52:29.668 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[DEBUG] 2025-10-21 14:52:29.668 [main] LoggerUtil - Vérification de l'existence de la commande n°3
+[WARN ] 2025-10-21 14:52:29.668 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:52:29.668 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[DEBUG] 2025-10-21 14:52:29.669 [main] LoggerUtil - Vérification de l'existence de la commande n°4
+[WARN ] 2025-10-21 14:52:29.669 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:52:29.669 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[DEBUG] 2025-10-21 14:52:29.670 [main] LoggerUtil - Vérification de l'existence de la commande n°5
+[WARN ] 2025-10-21 14:52:29.670 [main] LoggerUtil - La liste des commandes est vide.
+[INFO ] 2025-10-21 14:52:29.670 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-21 14:52:29.671 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:52:29.672 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:52:29.672 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:55:04.818 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:55:04.850 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:55:04.850 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 14:55:04.852 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:55:04.852 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:55:04.852 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 14:55:04.853 [main] LoggerUtil - === Début de vérification de l'existence de la commande ===
+[INFO ] 2025-10-21 14:55:04.859 [main] LoggerUtil - Commande 1 : LIVRE-1=0
+[INFO ] 2025-10-21 14:55:04.859 [main] LoggerUtil - Commande 1 : LIVRE-2=2
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - Commande 1 : VETEMENT-1=4
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - === Début de vérification de l'existence de la commande ===
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - Commande 2 : VETEMENT-2=3
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - Commande 2 : VETEMENT-3=7
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - Commande 2 : LIVRE-3=7
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - === Début de vérification de l'existence de la commande ===
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - Commande 3 : LIVRE-1=8
+[INFO ] 2025-10-21 14:55:04.860 [main] LoggerUtil - === Début de vérification de l'existence de la commande ===
+[INFO ] 2025-10-21 14:55:04.861 [main] LoggerUtil - Commande 4 : LIVRE-1=6
+[INFO ] 2025-10-21 14:55:04.861 [main] LoggerUtil - === Début de vérification de l'existence de la commande ===
+[INFO ] 2025-10-21 14:55:04.861 [main] LoggerUtil - Commande 5 : LIVRE-1=1
+[INFO ] 2025-10-21 14:55:04.862 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:55:04.862 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:55:04.862 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:57:14.488 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:57:14.522 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:57:14.523 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 14:57:14.526 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:57:14.526 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:57:14.526 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 14:57:14.531 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:57:14.532 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:57:14.532 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:57:37.332 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 14:57:37.334 [AWT-EventQueue-0] LoggerUtil - Affichage du stock demandé à 2025-10-21T14:57:37.334211200
+[INFO ] 2025-10-21 14:57:37.361 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 14:58:32.010 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 14:58:32.039 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 14:58:32.039 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 14:58:32.043 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 14:58:32.043 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:58:32.044 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 14:58:32.053 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 14:58:32.053 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 14:58:32.053 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 14:58:33.899 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 14:58:33.927 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 14:58:42.179 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 14:58:58.018 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-21 14:58:58.019 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-21 14:58:58.023 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-21 14:58:58.023 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 14:58:58.024 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-21 14:58:58.024 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-21 14:58:58.025 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 14:58:58.026 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[WARN ] 2025-10-21 14:58:58.026 [AWT-EventQueue-0] LoggerUtil - Commande 3 : stock insuffisant pour le produit LIVRE-1 (manque 8)
+[WARN ] 2025-10-21 14:58:58.026 [AWT-EventQueue-0] LoggerUtil - Commande n°3 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 14:58:58.027 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[WARN ] 2025-10-21 14:58:58.027 [AWT-EventQueue-0] LoggerUtil - Commande 4 : stock insuffisant pour le produit LIVRE-1 (manque 6)
+[WARN ] 2025-10-21 14:58:58.027 [AWT-EventQueue-0] LoggerUtil - Commande n°4 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 14:58:58.028 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[WARN ] 2025-10-21 14:58:58.028 [AWT-EventQueue-0] LoggerUtil - Commande 5 : stock insuffisant pour le produit LIVRE-1 (manque 1)
+[WARN ] 2025-10-21 14:58:58.029 [AWT-EventQueue-0] LoggerUtil - Commande n°5 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 14:58:58.029 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 0 commande(s) livrée(s), 5 en échec.
+[INFO ] 2025-10-21 14:58:58.029 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-21 14:58:58.032 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 14:58:58.033 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-21 14:58:58.033 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-21 14:58:58.034 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-21 14:58:58.035 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 14:59:07.406 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 0,00 € (0 livrées, 5 ignorées)
+[INFO ] 2025-10-21 14:59:15.088 [AWT-EventQueue-0] LoggerUtil - Envoi du rapport des commandes livrées.
+[INFO ] 2025-10-21 14:59:15.088 [AWT-EventQueue-0] LoggerUtil - === Génération du fichier des ventes livrées ===
+[INFO ] 2025-10-21 14:59:15.089 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 0,00 € (0 livrées, 5 ignorées)
+[INFO ] 2025-10-21 14:59:15.094 [AWT-EventQueue-0] LoggerUtil - Fichier rapport écrit : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\CommandesLivrees.txt
+[INFO ] 2025-10-21 14:59:15.100 [Thread-1] LoggerUtil - === Début de l'envoi de l'e-mail avec pièce jointe ===
+[DEBUG] 2025-10-21 14:59:15.600 [Thread-1] LoggerUtil - Clé API Brevo configurée.
+[INFO ] 2025-10-21 14:59:15.611 [Thread-1] LoggerUtil - Envoi de l’e-mail à florian.gerinte@gmail.com...
+[INFO ] 2025-10-21 14:59:16.433 [Thread-1] LoggerUtil - E-mail envoyé avec succès à florian.gerinte@gmail.com
+[INFO ] 2025-10-21 14:59:16.433 [Thread-1] LoggerUtil - === Fin du processus d'envoi de l'e-mail ===
+[INFO ] 2025-10-21 14:59:26.096 [AWT-EventQueue-0] LoggerUtil - Sauvegarde FTP.
+[INFO ] 2025-10-21 14:59:26.240 [Thread-3] LoggerUtil -  === Démarrage du Thread BackupFTP ===
+[INFO ] 2025-10-21 14:59:26.240 [Thread-5] LoggerUtil -  === Démarrage du Thread BackupFTP ===
+[INFO ] 2025-10-21 14:59:26.265 [Thread-5] LoggerUtil - Connexion au serveur FTP...
+[INFO ] 2025-10-21 14:59:26.265 [Thread-3] LoggerUtil - Connexion au serveur FTP...
+[INFO ] 2025-10-21 14:59:26.704 [Thread-3] LoggerUtil - Envoi du fichier : Produits.aes
+[INFO ] 2025-10-21 14:59:26.769 [Thread-5] LoggerUtil - Envoi du fichier : Commandes.aes
+[INFO ] 2025-10-21 14:59:26.836 [Thread-3] LoggerUtil - Sauvegarde sur FTP du fichier : Produits.aes Ok !
+[INFO ] 2025-10-21 14:59:26.880 [Thread-3] LoggerUtil - Déconnexion FTP réussie.
+[INFO ] 2025-10-21 14:59:26.881 [Thread-3] LoggerUtil - Sauvegarde FTP réussie.
+[INFO ] 2025-10-21 14:59:26.896 [Thread-5] LoggerUtil - Sauvegarde sur FTP du fichier : Commandes.aes Ok !
+[INFO ] 2025-10-21 14:59:26.925 [Thread-5] LoggerUtil - Déconnexion FTP réussie.
+[INFO ] 2025-10-21 14:59:26.925 [Thread-5] LoggerUtil - Sauvegarde FTP réussie.
+[INFO ] 2025-10-21 15:42:36.195 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:42:36.230 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:42:36.231 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:42:36.233 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:42:36.233 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:42:36.234 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:42:36.245 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:42:36.245 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:42:36.246 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 15:43:18.185 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:43:18.215 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:43:18.216 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:43:18.218 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:43:18.219 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:43:18.219 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:43:18.224 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:43:18.224 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:43:18.225 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 15:43:32.315 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:43:32.344 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:43:32.344 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:43:32.347 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:43:32.347 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:43:32.347 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:43:32.352 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:43:32.352 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:43:32.353 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 15:51:10.031 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:51:10.061 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:51:10.062 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:51:10.064 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:51:10.064 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:51:10.064 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:51:10.069 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:51:10.070 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:51:10.070 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 15:51:51.420 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:51:51.425 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:51:51.426 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:51:51.428 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:51:51.429 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:51:51.429 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:51:51.436 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:51:51.437 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:51:51.437 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 15:52:20.481 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:52:20.486 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:52:20.486 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:52:20.489 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:52:20.489 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:52:20.490 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:52:20.495 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:52:20.496 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:52:20.496 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 15:52:43.675 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 15:52:43.680 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 15:52:43.681 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 15:52:43.684 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 15:52:43.684 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 15:52:43.684 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 15:52:43.691 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 15:52:43.692 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 15:52:43.692 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:02:35.151 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:02:35.156 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:02:35.157 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:02:35.159 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:02:35.160 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:02:35.160 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:02:35.167 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:02:35.168 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:02:35.168 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:02:37.828 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:02:37.845 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:03:31.484 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:03:31.512 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:03:31.512 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:03:31.515 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:03:31.515 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:03:31.516 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:03:31.522 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:03:31.523 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:03:31.523 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:04:03.492 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:04:03.499 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:04:03.499 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:04:03.501 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:04:03.502 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:04:03.502 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:04:03.508 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:04:03.508 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:04:03.509 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:04:20.769 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:04:20.776 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:04:20.777 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:04:20.781 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:04:20.781 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:04:20.782 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:04:20.791 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:04:20.791 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:04:20.791 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:04:23.777 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:04:23.791 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:04:34.905 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:04:34.908 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:04:35.902 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:04:35.905 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:04:36.172 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:04:36.174 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:04:36.322 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:04:36.325 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:04:45.739 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:04:45.743 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:04:45.744 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:04:45.747 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:04:45.748 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:04:45.748 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:04:45.754 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:04:45.755 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:04:45.755 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:04:47.386 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:04:47.403 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:06:04.639 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:06:04.644 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:06:04.645 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:06:04.647 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:06:04.648 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:06:04.648 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:06:04.656 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:06:04.656 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:06:04.657 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:06:09.151 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:06:09.168 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:06:13.830 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.832 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.834 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.835 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.836 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.839 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.840 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.842 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.844 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:13.845 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:06:25.163 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:06:25.165 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:06:31.091 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:06:31.097 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:06:31.098 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:06:31.117 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:06:31.117 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:06:31.118 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:06:31.125 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:06:31.125 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:06:31.125 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:06:32.912 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:06:32.928 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:06:58.824 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:06:58.829 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:06:58.829 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:06:58.832 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:06:58.832 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:06:58.832 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:06:58.839 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:06:58.840 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:06:58.840 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:07:00.648 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:07:00.667 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:07:16.976 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:07:16.985 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:07:16.986 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:07:16.989 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:07:16.990 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:07:16.990 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:07:16.998 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:07:16.998 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:07:16.999 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:08:03.833 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:08:03.840 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:08:03.841 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:08:03.843 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:08:03.844 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:08:03.844 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:08:03.853 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:08:03.853 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:08:03.853 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:08:05.926 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:08:05.940 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[DEBUG] 2025-10-21 16:08:14.222 [AWT-EventQueue-0] LoggerUtil - Vérification si la commande n°1 est modifiable.
+[INFO ] 2025-10-21 16:11:24.067 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:11:24.091 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:11:24.092 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:11:24.094 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:11:24.095 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:11:24.095 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:11:24.102 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:11:24.102 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:11:24.102 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:11:49.188 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:11:49.206 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:11:52.152 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:11:52.154 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:11:58.533 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:11:58.535 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:20:20.974 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 16:20:20.979 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 16:20:20.979 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 16:20:20.982 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 16:20:20.982 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:20:20.982 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 16:20:20.989 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 16:20:20.990 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 16:20:20.990 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 16:20:31.696 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-21 16:20:31.697 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-21 16:20:31.701 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-21 16:20:31.701 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 16:20:31.720 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-21 16:20:31.720 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-21 16:20:31.720 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 16:20:31.721 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[WARN ] 2025-10-21 16:20:31.721 [AWT-EventQueue-0] LoggerUtil - Commande 3 : stock insuffisant pour le produit LIVRE-1 (manque 7)
+[WARN ] 2025-10-21 16:20:31.721 [AWT-EventQueue-0] LoggerUtil - Commande n°3 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 16:20:31.722 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[WARN ] 2025-10-21 16:20:31.722 [AWT-EventQueue-0] LoggerUtil - Commande 4 : stock insuffisant pour le produit LIVRE-1 (manque 5)
+[WARN ] 2025-10-21 16:20:31.722 [AWT-EventQueue-0] LoggerUtil - Commande n°4 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 16:20:31.729 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[DEBUG] 2025-10-21 16:20:31.732 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 1 → 0
+[INFO ] 2025-10-21 16:20:31.732 [AWT-EventQueue-0] LoggerUtil - Commande n°5 livrée avec succès.
+[INFO ] 2025-10-21 16:20:31.733 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 1 commande(s) livrée(s), 4 en échec.
+[INFO ] 2025-10-21 16:20:31.733 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-21 16:20:31.750 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:20:31.751 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-21 16:20:31.751 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-21 16:20:31.753 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-21 16:20:31.753 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:34.379 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:20:34.386 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:20:41.617 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.619 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.620 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.621 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.623 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.624 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.625 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.627 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.628 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:41.630 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:44.369 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 16:20:44.371 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 16:20:46.319 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-21 16:20:46.319 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-21 16:20:46.319 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-21 16:20:46.319 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 16:20:46.320 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-21 16:20:46.320 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-21 16:20:46.320 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 16:20:46.321 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[DEBUG] 2025-10-21 16:20:46.321 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 30 → 22
+[INFO ] 2025-10-21 16:20:46.321 [AWT-EventQueue-0] LoggerUtil - Commande n°3 livrée avec succès.
+[INFO ] 2025-10-21 16:20:46.322 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[DEBUG] 2025-10-21 16:20:46.322 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 22 → 16
+[INFO ] 2025-10-21 16:20:46.322 [AWT-EventQueue-0] LoggerUtil - Commande n°4 livrée avec succès.
+[INFO ] 2025-10-21 16:20:46.323 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[DEBUG] 2025-10-21 16:20:46.323 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 16 → 15
+[INFO ] 2025-10-21 16:20:46.323 [AWT-EventQueue-0] LoggerUtil - Commande n°5 livrée avec succès.
+[INFO ] 2025-10-21 16:20:46.323 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 3 commande(s) livrée(s), 2 en échec.
+[INFO ] 2025-10-21 16:20:46.324 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-21 16:20:46.326 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 16:20:46.327 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-21 16:20:46.327 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-21 16:20:46.327 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-21 16:20:46.328 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 16:20:47.991 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-21 16:20:55.432 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 16:21:15.105 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-21 16:21:24.081 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.

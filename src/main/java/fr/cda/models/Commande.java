@@ -129,6 +129,10 @@ public class Commande {
                         p.getPrix(),
                         lc.getQuantiteCommande(),
                         totalLigne));
+                if(!getLivre()){
+
+                }
+
             }
 
             sb.append(separateur);
@@ -137,6 +141,7 @@ public class Commande {
             sb.append(String.format(Locale.US, "%" + (largeurRef + largeurNom + largeurPrix + largeurQte + 15) + "s %.2f €%n",
                     "TOTAL COMMANDE :", totalCommande));
             //TODO afficher produits manquants SI etat commande NON livree
+
         }
 
         return sb.toString();

@@ -3535,3 +3535,237 @@ STOCK DU 2025-10-21
 [INFO ] 2025-10-21 16:20:55.432 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
 [INFO ] 2025-10-21 16:21:15.105 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
 [INFO ] 2025-10-21 16:21:24.081 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:11:46.720 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 18:11:46.727 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 18:11:46.727 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 18:11:46.746 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 18:11:46.747 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 18:11:46.748 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 18:11:46.784 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 18:11:46.785 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 18:11:46.785 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 18:11:48.943 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-21 18:11:51.950 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 18:11:51.960 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 18:11:54.731 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-21 18:11:54.732 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-21 18:11:54.739 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-21 18:11:54.740 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 18:11:54.749 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-21 18:11:54.749 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-21 18:11:54.750 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 18:11:54.752 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[DEBUG] 2025-10-21 18:11:54.756 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 15 → 7
+[INFO ] 2025-10-21 18:11:54.757 [AWT-EventQueue-0] LoggerUtil - Commande n°3 livrée avec succès.
+[INFO ] 2025-10-21 18:11:54.758 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[DEBUG] 2025-10-21 18:11:54.759 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 7 → 1
+[INFO ] 2025-10-21 18:11:54.759 [AWT-EventQueue-0] LoggerUtil - Commande n°4 livrée avec succès.
+[INFO ] 2025-10-21 18:11:54.760 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[DEBUG] 2025-10-21 18:11:54.761 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 1 → 0
+[INFO ] 2025-10-21 18:11:54.761 [AWT-EventQueue-0] LoggerUtil - Commande n°5 livrée avec succès.
+[INFO ] 2025-10-21 18:11:54.762 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 3 commande(s) livrée(s), 2 en échec.
+[INFO ] 2025-10-21 18:11:54.763 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-21 18:11:54.769 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 18:11:54.770 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-21 18:11:54.771 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-21 18:11:54.772 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-21 18:11:54.772 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:05.382 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-21 18:12:05.386 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-21 18:12:13.093 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.095 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.096 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.097 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.099 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.100 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.102 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.103 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.104 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:13.105 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:12:15.416 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:29.560 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:33.531 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-21 18:12:35.593 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:45.845 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:46.707 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:47.248 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:47.503 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:47.763 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:48.197 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:12:56.508 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-21 18:12:56.515 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-21 18:12:56.516 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-21 18:12:56.521 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-21 18:12:56.521 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 18:12:56.522 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-21 18:12:56.533 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-21 18:12:56.533 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-21 18:12:56.534 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-21 18:12:58.768 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-21 18:13:03.666 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-21 18:13:03.671 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-21 18:13:03.675 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-21 18:13:03.676 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 18:13:03.677 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-21 18:13:03.677 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-21 18:13:03.678 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-21 18:13:03.679 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[DEBUG] 2025-10-21 18:13:03.682 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 15 → 7
+[INFO ] 2025-10-21 18:13:03.683 [AWT-EventQueue-0] LoggerUtil - Commande n°3 livrée avec succès.
+[INFO ] 2025-10-21 18:13:03.684 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[DEBUG] 2025-10-21 18:13:03.685 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 7 → 1
+[INFO ] 2025-10-21 18:13:03.685 [AWT-EventQueue-0] LoggerUtil - Commande n°4 livrée avec succès.
+[INFO ] 2025-10-21 18:13:03.686 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[DEBUG] 2025-10-21 18:13:03.686 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 1 → 0
+[INFO ] 2025-10-21 18:13:03.687 [AWT-EventQueue-0] LoggerUtil - Commande n°5 livrée avec succès.
+[INFO ] 2025-10-21 18:13:03.688 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 3 commande(s) livrée(s), 2 en échec.
+[INFO ] 2025-10-21 18:13:03.689 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-21 18:13:03.695 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-21 18:13:03.697 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-21 18:13:03.698 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-21 18:13:03.700 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-21 18:13:03.700 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-21 18:13:12.986 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-24 09:38:47.646 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-24 09:38:47.702 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-24 09:38:47.702 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-24 09:38:47.728 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-24 09:38:47.728 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 09:38:47.728 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-24 09:38:47.806 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-24 09:38:47.806 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-24 09:38:47.806 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-24 09:38:50.255 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-24 09:38:50.267 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-24 09:39:10.119 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.124 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.126 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.129 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.130 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.132 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.133 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.135 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.136 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:10.138 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:19.315 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-24 09:39:19.316 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-24 09:39:20.950 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-24 09:39:23.245 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-24 09:39:23.246 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-24 09:39:23.249 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-24 09:39:23.250 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 09:39:23.251 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-24 09:39:23.251 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-24 09:39:23.251 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 09:39:23.252 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[DEBUG] 2025-10-24 09:39:23.253 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 15 → 7
+[INFO ] 2025-10-24 09:39:23.254 [AWT-EventQueue-0] LoggerUtil - Commande n°3 livrée avec succès.
+[INFO ] 2025-10-24 09:39:23.254 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[DEBUG] 2025-10-24 09:39:23.254 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 7 → 1
+[INFO ] 2025-10-24 09:39:23.254 [AWT-EventQueue-0] LoggerUtil - Commande n°4 livrée avec succès.
+[INFO ] 2025-10-24 09:39:23.255 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[DEBUG] 2025-10-24 09:39:23.255 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 1 → 0
+[INFO ] 2025-10-24 09:39:23.255 [AWT-EventQueue-0] LoggerUtil - Commande n°5 livrée avec succès.
+[INFO ] 2025-10-24 09:39:23.256 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 3 commande(s) livrée(s), 2 en échec.
+[INFO ] 2025-10-24 09:39:23.256 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-24 09:39:23.258 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 09:39:23.259 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-24 09:39:23.260 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-24 09:39:23.261 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-24 09:39:23.261 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 09:39:36.024 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-24 10:41:52.681 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-24 10:41:52.760 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-24 10:41:52.760 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-24 10:41:52.781 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-24 10:41:52.781 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 10:41:52.782 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-24 10:41:52.824 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-24 10:41:52.824 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-24 10:41:52.825 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-24 10:42:02.074 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-24 10:42:03.456 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-24 10:42:08.623 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-24 10:42:08.624 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-24 10:42:08.628 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-24 10:42:08.629 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:42:08.631 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-24 10:42:08.631 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-24 10:42:08.631 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:42:08.633 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[WARN ] 2025-10-24 10:42:08.633 [AWT-EventQueue-0] LoggerUtil - Commande 3 : stock insuffisant pour le produit LIVRE-1 (manque 8)
+[WARN ] 2025-10-24 10:42:08.634 [AWT-EventQueue-0] LoggerUtil - Commande n°3 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:42:08.634 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[WARN ] 2025-10-24 10:42:08.635 [AWT-EventQueue-0] LoggerUtil - Commande 4 : stock insuffisant pour le produit LIVRE-1 (manque 6)
+[WARN ] 2025-10-24 10:42:08.635 [AWT-EventQueue-0] LoggerUtil - Commande n°4 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:42:08.635 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[WARN ] 2025-10-24 10:42:08.636 [AWT-EventQueue-0] LoggerUtil - Commande 5 : stock insuffisant pour le produit LIVRE-1 (manque 1)
+[WARN ] 2025-10-24 10:42:08.636 [AWT-EventQueue-0] LoggerUtil - Commande n°5 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:42:08.637 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 0 commande(s) livrée(s), 5 en échec.
+[INFO ] 2025-10-24 10:42:08.637 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-24 10:42:08.641 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 10:42:08.642 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-24 10:42:08.643 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-24 10:42:08.645 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-24 10:42:08.646 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:42:14.168 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-24 10:42:20.663 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-24 10:42:20.670 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-24 10:44:02.591 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-24 10:44:02.622 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-24 10:44:02.623 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-24 10:44:02.626 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-24 10:44:02.627 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 10:44:02.627 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-24 10:44:02.645 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-24 10:44:02.646 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-24 10:44:02.646 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-24 10:44:04.463 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-24 10:44:08.783 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 0,00 € (0 livrées, 5 ignorées)
+[INFO ] 2025-10-24 10:44:14.799 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-10-24 10:44:14.822 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-10-24 10:44:21.576 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.578 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.579 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.580 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.582 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.583 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.585 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.587 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.589 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:21.591 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:23.663 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-10-24 10:44:28.462 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-10-24 10:44:28.463 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[WARN ] 2025-10-24 10:44:28.467 [AWT-EventQueue-0] LoggerUtil - Commande 1 : stock insuffisant pour le produit VETEMENT-1 (manque 1)
+[WARN ] 2025-10-24 10:44:28.467 [AWT-EventQueue-0] LoggerUtil - Commande n°1 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:44:28.468 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°2
+[WARN ] 2025-10-24 10:44:28.468 [AWT-EventQueue-0] LoggerUtil - Commande 2 : stock insuffisant pour le produit VETEMENT-3 (manque 1)
+[WARN ] 2025-10-24 10:44:28.468 [AWT-EventQueue-0] LoggerUtil - Commande n°2 non livrée : problème(s) détecté(s).
+[INFO ] 2025-10-24 10:44:28.469 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°3
+[DEBUG] 2025-10-24 10:44:28.471 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 15 → 7
+[INFO ] 2025-10-24 10:44:28.472 [AWT-EventQueue-0] LoggerUtil - Commande n°3 livrée avec succès.
+[INFO ] 2025-10-24 10:44:28.472 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°4
+[DEBUG] 2025-10-24 10:44:28.472 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 7 → 1
+[INFO ] 2025-10-24 10:44:28.473 [AWT-EventQueue-0] LoggerUtil - Commande n°4 livrée avec succès.
+[INFO ] 2025-10-24 10:44:28.473 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°5
+[DEBUG] 2025-10-24 10:44:28.473 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 1 → 0
+[INFO ] 2025-10-24 10:44:28.473 [AWT-EventQueue-0] LoggerUtil - Commande n°5 livrée avec succès.
+[INFO ] 2025-10-24 10:44:28.474 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 3 commande(s) livrée(s), 2 en échec.
+[INFO ] 2025-10-24 10:44:28.474 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-10-24 10:44:28.477 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 10:44:28.478 [AWT-EventQueue-0] LoggerUtil - 5 commande(s) à traiter.
+[INFO ] 2025-10-24 10:44:28.478 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-10-24 10:44:28.479 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-10-24 10:44:28.479 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-10-24 10:44:33.605 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)
+[INFO ] 2025-10-24 10:44:41.842 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-10-24 10:44:41.853 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[DEBUG] 2025-10-24 10:44:41.854 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Produits.txt
+[INFO ] 2025-10-24 10:44:41.858 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-10-24 10:44:41.858 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[DEBUG] 2025-10-24 10:44:41.859 [main] LoggerUtil - Fichier trouvé : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\Commandes.txt
+[INFO ] 2025-10-24 10:44:41.868 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-10-24 10:44:41.869 [main] LoggerUtil - Liste des commandes mise à jour dans le site (5 commandes).
+[INFO ] 2025-10-24 10:44:41.869 [main] LoggerUtil - === Fin du chargement des bons de commande ===
+[INFO ] 2025-10-24 10:44:43.450 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 127,50 € (3 livrées, 2 ignorées)

@@ -153,6 +153,7 @@ public class SiteController {
         return sb.toString();
     }
 
+
     public void chargerBonsDeCommandeDepuisFichier() {
         List<Commande> listeCommandes = new ArrayList<>();
         File fichier = new File("data/Commandes.txt");
@@ -171,76 +172,16 @@ public class SiteController {
 
         try (BufferedReader br = new BufferedReader(new FileReader(fichier))) {
             String ligne;
-
             while ((ligne = br.readLine()) != null) {
                 ligneCount++;
-
                 if (ligne.isBlank()) {
                     LoggerUtil.log.debug("Ligne " + ligneCount + " vide - ignorée");
                     continue;
                 }
-                //On découpe chaque ligne en 6 élements
-                String[] elements = ligne.split(";", 6);
-                if (elements.length == 6) {
-                    try {
-                        int numCommande = Integer.parseInt(elements[0].trim());
-                        String dateCreation = elements[1].trim();
-                        String nomClient = elements[2].trim();
 
-                        //Meme procédé pour l'élément à l'index 3 qui contient lui-même deux éléments (refProduitCommande et quantiteProduitCommande)
-                        String[] refEtQuantiteProduit = elements[3].trim().split("=");
-                        String refProduitCommande = refEtQuantiteProduit[0].trim();
-                        int quantiteProduitCommande = Integer.parseInt(refEtQuantiteProduit[1].trim());
-
-                        Produit produitCommande = site.trouverProduitParId(refProduitCommande);
-                        if (produitCommande == null) {
-                            LoggerUtil.log.warn("Ligne " + ligneCount + " : produit " + refProduitCommande + " introuvable dans le stock.");
-                            continue;
-                        }
-
-                        LigneCommande ligneCommande = new LigneCommande(produitCommande, quantiteProduitCommande);
-                        boolean estLivree = Boolean.parseBoolean(elements[4]);
-                        String commentaireSiLivraisonImpossible = elements[5];
-
-                        Commande commandeExistante = null;
-                        for (Commande c : listeCommandes) {
-                            if (c.getNumCommande() == numCommande) {
-                                commandeExistante = c;
-                                break;
-                            }
-                        }
-
-                        if (commandeExistante == null) {
-                            List<LigneCommande> listeLignesCommandes = new ArrayList<>();
-                            listeLignesCommandes.add(ligneCommande);
-
-                            if (existeCommande(numCommande)) {
-                                LoggerUtil.log.warn("Commande déjà existante : " + numCommande);
-                                continue;
-                            }
-
-                            try {
-                                Commande nouvelleCommande = CommandeFactory.createCommande(
-                                        numCommande,
-                                        dateCreation,
-                                        nomClient,
-                                        listeLignesCommandes,
-                                        estLivree,
-                                        commentaireSiLivraisonImpossible
-                                );
-                                listeCommandes.add(nouvelleCommande);
-                            } catch (IllegalArgumentException e) {
-                                LoggerUtil.log.warn("Impossible de créer la commande " + numCommande + " : " + e.getMessage());
-                            }
-                            commandesAjoutees++;
-
-                        } else {
-                            commandeExistante.getLignesCommandes().add(ligneCommande); }
-                    } catch (NumberFormatException e) {
-                        LoggerUtil.log.warn("Erreur de format numérique à la ligne " + ligneCount + " : " + ligne);
-                    }
-                } else {
-                    LoggerUtil.log.warn("Ligne mal formatée (" + ligneCount + ") : " + ligne);
+                // Ici on délègue le traitement à une sous-méthode
+                if (traiterLigneCommande(ligne, ligneCount, listeCommandes)) {
+                    commandesAjoutees++;
                 }
             }
 
@@ -252,6 +193,74 @@ public class SiteController {
         site.setListeCommande(listeCommandes);
         LoggerUtil.log.info("Liste des commandes mise à jour dans le site (" + listeCommandes.size() + " commandes).");
         LoggerUtil.log.info("=== Fin du chargement des bons de commande ===");
+    }
+
+
+    private boolean traiterLigneCommande(String ligne, int ligneCount, List<Commande> listeCommandes) {
+        String[] elements = ligne.split(";", 6);
+        if (elements.length != 6) {
+            LoggerUtil.log.warn("Ligne mal formatée (" + ligneCount + ") : " + ligne);
+            return false;
+        }
+
+        try {
+            int numCommande = Integer.parseInt(elements[0].trim());
+            String dateCreation = elements[1].trim();
+            String nomClient = elements[2].trim();
+
+            String[] refEtQuantite = elements[3].trim().split("=");
+            String refProduit = refEtQuantite[0].trim();
+            int quantite = Integer.parseInt(refEtQuantite[1].trim());
+
+            Produit produit = site.trouverProduitParId(refProduit);
+            if (produit == null) {
+                LoggerUtil.log.warn("Ligne " + ligneCount + " : produit " + refProduit + " introuvable.");
+                return false;
+            }
+
+            LigneCommande ligneCommande = new LigneCommande(produit, quantite);
+            boolean estLivree = Boolean.parseBoolean(elements[4]);
+            String commentaire = elements[5];
+
+            Commande commandeExistante = null;
+            for (Commande c : listeCommandes) {
+                if (c.getNumCommande() == numCommande) {
+                    commandeExistante = c;
+                    break;
+                }
+            }
+
+// Si la commande existe déjà dans la liste, on ajoute simplement la ligne
+            if (commandeExistante != null) {
+                commandeExistante.getLignesCommandes().add(ligneCommande);
+                return false;
+            }
+
+// Si la commande existe déjà dans le site, on log et on quitte
+            if (existeCommande(numCommande)) {
+                LoggerUtil.log.warn("Commande déjà existante : " + numCommande);
+                return false;
+            }
+
+// Sinon, on crée la commande
+            List<LigneCommande> lignes = new ArrayList<>();
+            lignes.add(ligneCommande);
+
+            try {
+                Commande nouvelleCommande = CommandeFactory.createCommande(
+                        numCommande, dateCreation, nomClient, lignes, estLivree, commentaire
+                );
+                listeCommandes.add(nouvelleCommande);
+                return true;
+            } catch (IllegalArgumentException e) {
+                LoggerUtil.log.warn("Impossible de créer la commande " + numCommande + " : " + e.getMessage());
+                return false;
+            }
+
+        } catch (NumberFormatException e) {
+            LoggerUtil.log.warn("Erreur de format numérique à la ligne " + ligneCount + " : " + ligne);
+            return false;
+        }
     }
 
     public void sauvegarderCommandesDansFichier() {
@@ -426,50 +435,6 @@ public class SiteController {
         return true;
     }
 
-    public double calculTotalVentesLivrees() {
-        List<Commande> listeCommandes = site.getListeCommande();
-        double totalVentes = 0;
-
-        if (listeCommandes == null || listeCommandes.isEmpty()) {
-            LoggerUtil.log.warn("Aucune commande dans la liste — total ventes = 0.");
-            return 0;
-        }
-
-        int commandesComptabilisees = 0;
-        int commandesIgnorees = 0;
-
-        for (Commande c : listeCommandes) {
-            if (c.getEstLivree()) {
-                double totalCommande = 0;
-                for (LigneCommande l : c.getLignesCommandes()) {
-                    double totalLigneCommande = l.getQuantiteCommande() * l.getProduitCommande().getPrix();
-                    totalCommande += totalLigneCommande;
-                    LoggerUtil.log.debug(
-                            String.format("Commande %d — %s x %d = %.2f €",
-                                    c.getNumCommande(),
-                                    l.getProduitCommande().getRef(),
-                                    l.getQuantiteCommande(),
-                                    totalLigneCommande)
-                    );
-                }
-                totalVentes += totalCommande;
-                commandesComptabilisees++;
-                LoggerUtil.log.info(
-                        String.format("Commande %d comptabilisée : total %.2f €", c.getNumCommande(), totalCommande)
-                );
-            } else {
-                commandesIgnorees++;
-                LoggerUtil.log.debug("Commande " + c.getNumCommande() + " ignorée (non livrée).");
-            }
-        }
-
-        LoggerUtil.log.info(
-                String.format("Calcul terminé : %.2f € total, %d commande(s) comptabilisée(s), %d ignorée(s).",
-                        totalVentes, commandesComptabilisees, commandesIgnorees)
-        );
-
-        return totalVentes;
-    }
 
     public String afficherTotalVentesLivrees() {
 
@@ -521,6 +486,7 @@ public class SiteController {
 
         return rapport.toString();
     }
+
 
     public Path genererFichierRapportVentesLivrees() {
         LoggerUtil.log.info("=== Génération du fichier des ventes livrées ===");

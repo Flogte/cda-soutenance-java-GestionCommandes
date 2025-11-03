@@ -8,8 +8,14 @@ import javax.swing.*;
 import java.io.IOException;
 
 
-// Classe de definition de l'IHM principale de l'application mediatheque
 
+/**
+ * Classe de définition de l'Interface Homme-Machine (IHM) principale de l'application de gestion de site de vente.
+
+ * Elle initialise l'interface graphique (basée sur la classe Formulaire)
+ * et gère les événements des boutons pour déclencher les actions de la logique métier
+ * via le SiteController.
+ */
 public class GUISite implements FormulaireInt
 {
     private SiteController siteController;  // la mediatheque
@@ -24,7 +30,7 @@ public class GUISite implements FormulaireInt
         siteController.chargerBonsDeCommandeDepuisFichier();
 
         // Creation du formulaire
-        Formulaire form = new Formulaire("Site de vente",this,1400,730);
+        Formulaire form = new Formulaire("StockPilot",this,1400,730);
 
         //  Creation des elements de l'IHM
         //
@@ -54,7 +60,7 @@ public class GUISite implements FormulaireInt
         form.setPosition(350,0);
         form.addZoneText("RESULTATS","Resultats",
                             true,
-                            "",
+                            "********** Bienvenue sur StockPilot ! **********",
                             1000,700);
 
         // Affichage du formulaire
@@ -159,7 +165,7 @@ public class GUISite implements FormulaireInt
             String res = "Mail envoyé.";
             form.setValeurChamp("RESULTATS",res);
 
-            // Affiche une modale
+
             JOptionPane.showMessageDialog(null, res, "Information", JOptionPane.INFORMATION_MESSAGE);
         }
 

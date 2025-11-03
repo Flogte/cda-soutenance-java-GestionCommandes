@@ -1,15 +1,13 @@
 package fr.cda.util;
 
-import java.io.File;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
-import java.util.List;
+
 
 /**
  * Classe utilitaire regroupant les méthodes de validation et d'assistance
  * pour le projet de gestion de produits et commandes.
- *
  * Les commentaires expliquent le rôle et la logique attendue.
  */
 public class Utils {
@@ -68,9 +66,6 @@ public class Utils {
 
     }
 
-    // ------------------------------------------------------------
-    // 2. Chaînes et formats
-    // ------------------------------------------------------------
 
     /**
      * Vérifie que la chaîne contient uniquement des lettres et/ou chiffres.
@@ -89,10 +84,6 @@ public class Utils {
         return alphanumerique;
     }
 
-
-    // ------------------------------------------------------------
-    // 4. Dates
-    // ------------------------------------------------------------
 
     /**
      * Convertit une chaîne JJ/MM/AAAA en LocalDate.
@@ -134,48 +125,9 @@ public class Utils {
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy");
         try {
             LocalDate date = LocalDate.parse(s, formatter);
-            // La date est correcte
             return true;
         } catch (DateTimeParseException e) {
-            //TODO gérer l'erreur : format invalide ou date impossible
             return false;
         }
     }
-
-
-    // ------------------------------------------------------------
-    // 6. Données métier (produits / commandes)
-    // ------------------------------------------------------------
-
-    /**
-     * Vérifie que la référence produit existe dans le stock.
-     * @param ref référence à vérifier
-     * @param stock liste des produits
-     * @return true si la référence est présente
-     */
-    public static boolean estReferenceProduitValide(String ref, List<?> stock) {
-        return false;
-    }
-
-    /**
-     * Vérifie la disponibilité d’un produit dans le stock.
-     * @param ref référence du produit
-     * @param qte quantité demandée
-     * @param stock liste des produits
-     * @return true si le stock est suffisant
-     */
-    public static boolean produitDisponible(String ref, int qte, List<?> stock) {
-        return false;
-    }
-
-    /**
-     * Vérifie si une commande existe dans la liste.
-     * @param num numéro de commande
-     * @param commandes liste des commandes
-     * @return true si la commande existe
-     */
-    public static boolean commandeExiste(int num, List<?> commandes) {
-        return false;
-    }
-
 }

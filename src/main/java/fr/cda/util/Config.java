@@ -2,6 +2,14 @@ package fr.cda.util;
 
 import io.github.cdimascio.dotenv.Dotenv;
 
+/**
+ * Classe utilitaire statique pour centraliser l'accès à toutes les variables de configuration.
+ * Les valeurs de configuration sont chargées au démarrage à partir d'un fichier d'environnement ".env"
+ * en utilisant la librairie Dotenv.
+ * Elle permet de récupérer des chemins de fichiers, des identifiants de connexion FTP
+ * et des clés secrètes de manière sécurisée et centralisée.
+ */
+
 public class Config {
     private static final Dotenv dotenv = Dotenv.load();
 
@@ -13,8 +21,8 @@ public class Config {
         return dotenv.get("COMMANDES_FILE");
     }
 
-    public static String getCommandesLivrees() {
-        return dotenv.get("COMMANDESLIVREES_DIR");
+    public static String getCommandesLivreesFile() {
+        return dotenv.get("COMMANDESLIVREES_FILE");
     }
 
     public static String getProduitsAESFile() {

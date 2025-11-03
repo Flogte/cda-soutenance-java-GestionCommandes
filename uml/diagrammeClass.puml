@@ -1,0 +1,60 @@
+@startuml
+title Diagramme de Classes- Gestion Commandes & Stock
+
+skinparam classAttributeIconSize 0
+hide empty members
+
+class SiteController {
+    - site : Site
+    + livrerCommandes() : String
+    + afficherStockProduits() : String
+    + afficherToutesLesCommandes() : String
+}
+
+class Site {
+    - listeProduits : List<Produit>
+    - listeCommandes : List<Commande>
+}
+
+class Produit {
+    - ref : String
+    - nom : String
+    - prix : double
+    - qteStock : int
+}
+
+class Commande {
+    - numCommande : int
+    - lignesCommandes : List<LigneCommande>
+    - estLivree : boolean
+}
+
+class LigneCommande {
+    - produit : Produit
+    - quantite : int
+}
+
+class GUISite {
+    - siteController : SiteController
+}
+
+class GUIModifierCommande {
+    - siteController : SiteController
+}
+
+class GUIModifierStock {
+    - siteController : SiteController
+}
+
+
+GUISite --> SiteController
+GUIModifierCommande --> SiteController
+GUIModifierStock --> SiteController
+
+SiteController --> Site
+Site --> Produit
+Site --> Commande
+Commande --> LigneCommande
+LigneCommande --> Produit
+
+@enduml

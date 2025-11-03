@@ -1,11 +1,25 @@
 === RAPPORT DES VENTES LIVRÉES ===
 Commande 1 (Macron Brigitte) ignorée (non livrée)
-Commande 2 (Chirac Bernadette) ignorée (non livrée)
-Commande 3 (Martin Jacques) ignorée (non livrée)
-Commande 4 (Bruni Carla) ignorée (non livrée)
-Commande 5 (Gerinte Florian) ignorée (non livrée)
+
+Commande 2 (Chirac Bernadette) :
+   - VETEMENT-2 x 3 = 69,00 €
+   - VETEMENT-3 x 7 = 210,00 €
+   - LIVRE-3 x 7 = 77,00 €
+   => Total commande : 356,00 €
+
+Commande 3 (Martin Jacques) :
+   - LIVRE-1 x 8 = 68,00 €
+   => Total commande : 68,00 €
+
+Commande 4 (Bruni Carla) :
+   - LIVRE-1 x 6 = 51,00 €
+   => Total commande : 51,00 €
+
+Commande 5 (Gerinte Florian) :
+   - LIVRE-1 x 1 = 8,50 €
+   => Total commande : 8,50 €
 
 -----------------------------------
-TOTAL GLOBAL : 0,00 €
-0 commande(s) livrée(s), 5 ignorée(s)
+TOTAL GLOBAL : 483,50 €
+4 commande(s) livrée(s), 1 ignorée(s)
 ===================================

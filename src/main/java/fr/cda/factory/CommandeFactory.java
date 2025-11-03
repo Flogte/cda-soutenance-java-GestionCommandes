@@ -7,7 +7,9 @@ import fr.cda.util.Utils;
 import java.util.List;
 
 /**
- * Fabrique des objets Commande après validation de leurs données.
+ * Classe utilitaire pour créer des objets Commande de manière sécurisée.
+ * Elle s'assure que les données de base (date, nom du client) sont valides
+ * avant de construire une nouvelle commande.
  */
 public class CommandeFactory {
 
@@ -26,6 +28,7 @@ public class CommandeFactory {
         if (Utils.estVide(nomClient)) {
             throw new IllegalArgumentException("Le nom du client ne peut pas être vide.");
         }
+
 
         return new Commande(
                 numCommande,

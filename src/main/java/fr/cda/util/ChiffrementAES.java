@@ -11,6 +11,15 @@ import java.io.FileOutputStream;
 import java.security.SecureRandom;
 import java.security.spec.KeySpec;
 
+
+/**
+ * Classe utilitaire pour chiffrer et déchiffrer des fichiers en utilisant
+ * l'algorithme de chiffrement symétrique AES (Advanced Encryption Standard).
+ * <p>
+ * Elle utilise PBKDF2 pour dériver une clé forte à partir du mot de passe
+ * et stocke le sel (Salt) et le vecteur d'initialisation (IV) au début du fichier
+ * chiffré pour garantir la sécurité et la reproductibilité du déchiffrement.
+ */
 public class ChiffrementAES {
 
     private static final int KEY_SIZE = 256;

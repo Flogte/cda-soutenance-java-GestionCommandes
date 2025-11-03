@@ -1,0 +1,32 @@
+@startuml
+title Diagramme de Séquence : Sauvegarde FTP Sécurisée
+
+actor Utilisateur as user
+participant GUISite as ihm
+participant SiteController as controller
+participant "Serveur FTP" as ftp
+
+== Lancement du Processus ==
+user -> ihm: Clique sur "Sauvegarde FTP"
+ihm -> controller: backupFtpAES()
+activate controller
+
+note over controller: Chiffre localement les fichiers Produits.txt et Commandes.txt
+
+== Transfert parallèle (asynchrone) ==
+par Transfert Produits.aes
+    controller ->> ftp: backupFichierVersFtp(Produits.aes)
+    ftp --> controller: OK
+end
+
+par Transfert Commandes.aes
+    controller ->> ftp: backupFichierVersFtp(Commandes.aes)
+    ftp --> controller: OK
+end
+
+== Retour à l'IHM ==
+controller --> ihm: Message de confirmation
+deactivate controller
+ihm -> user: Afficher confirmation (JOptionPane)
+
+@enduml

@@ -11,7 +11,12 @@ import fr.cda.util.LoggerUtil;
 import java.io.File;
 
 
-//Classe principale d'éxécution du projet
+/**
+ * Classe principale et point d'entrée de l'application de gestion de site.
+ * Cette classe est responsable de l'initialisation des composants clés
+ * du modèle MVC (Modèle-Vue-Contrôleur) :
+ * Elle lance ensuite l'interface graphique (GUI) qui démarre l'application.
+ */
 public class Main {
     public static void main(String[] args) throws Exception {
         LoggerUtil.log.info("Lancement du programme.");

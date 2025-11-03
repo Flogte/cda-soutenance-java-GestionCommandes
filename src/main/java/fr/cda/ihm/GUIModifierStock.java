@@ -2,15 +2,15 @@ package fr.cda.ihm;
 
 
 import fr.cda.controllers.SiteController;
-import fr.cda.models.Commande;
-import fr.cda.models.LigneCommande;
 import fr.cda.models.Produit;
-import fr.cda.util.LoggerUtil;
-
-import java.util.ArrayList;
-import java.util.List;
 
 
+/**
+ * Classe de l'Interface Homme-Machine (IHM) dédiée à la modification manuelle des quantités
+ * de produits dans le stock.
+ * Cette fenêtre présente un champ de saisie pour chaque produit existant,
+ * permettant à l'utilisateur de mettre à jour directement l'inventaire.
+ */
 public class GUIModifierStock implements FormulaireInt {
 
     private SiteController siteController;  // la mediatheque
@@ -21,7 +21,7 @@ public class GUIModifierStock implements FormulaireInt {
         this.siteController = siteController;
 
         // Creation du formulaire
-        Formulaire form = new Formulaire("Site de vente",this,400,1000);
+        Formulaire form = new Formulaire("Modifier Stock",this,400,1000);
         form.setPosition(20,10);
         for (Produit produitEnStock : siteController.getSite().getListeProduitEnStock()){
             form.addLabel(produitEnStock.getNom());
@@ -64,8 +64,8 @@ public class GUIModifierStock implements FormulaireInt {
 
                 // Mettre à jour la quantité de la ligne de commande
                 produitStock.setQteStock(nouvelleQuantite);
-                siteController.sauvegarderProduitsDansFichier();
             }
+            siteController.sauvegarderProduitsDansFichier();
         }
 
         if(nomSubmit.equals("FERMER")){

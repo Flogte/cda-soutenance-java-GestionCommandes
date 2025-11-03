@@ -1,0 +1,55 @@
+@startuml
+title Diagramme de Séquence : Livraison des Commandes
+
+actor Utilisateur as user
+participant GUISite as ihm
+participant SiteController as controller
+database Fichiers as db
+
+== Lancement et Traitement ==
+
+user -> ihm: Clique sur "LIVRER"
+
+ihm -> controller: livrerCommandes()
+activate controller
+
+note over controller: Récupère la liste des Commandes et Produits du Site (modèle)
+
+loop pour chaque Commande à livrer
+    alt Vérification des Lignes de Commande
+        note over controller: Vérifie si le stock est suffisant pour tous les produits (via Site)
+    end alt
+
+    alt Stock suffisant
+        controller -> controller: Décrémenter le stock des Produits (en mémoire)
+        controller -> controller: Marquer la Commande comme Livrée (en mémoire)
+    else Stock insuffisant (Échec)
+        controller -> controller: Marquer la Commande comme Non Livrée (en mémoire)
+        controller -> controller: Ajouter un Commentaire d'échec
+    end
+end loop
+
+note over controller: Génération du résumé de la livraison (String)
+
+== Sauvegarde des changements ==
+
+controller -> controller: sauvegarderCommandesDansFichier()
+note over controller: Lit les états modifiés des Commandes
+
+controller -> db: Écrire Commandes.txt
+db --> controller: Commandes sauvegardées
+
+controller -> controller: sauvegarderProduitsDansFichier()
+note over controller: Lit les quantités de stock modifiées
+
+controller -> db: Écrire Produits.txt
+db --> controller: Produits sauvegardés
+
+== Affichage du Résultat ==
+
+controller --> ihm: Résultat de la livraison (String)
+deactivate controller
+
+ihm -> user: Afficher le résumé
+
+@enduml

@@ -1,9 +1,9 @@
-LIVRE-1;Les Miserables de Victor Hugo;8.5;0
-LIVRE-2;La Peste de Albert Camus;8.5;15
-VETEMENT-1;Pantalon bleu taille 44 homme;12.0;3
-VETEMENT-2;Pantalon jean femme 48;23.0;4
+LIVRE-1;Les Miserables de Victor Hugo;8.5;1
+LIVRE-2;La Peste de Albert Camus;8.5;5
+VETEMENT-1;Pantalon bleu taille 44 homme;12.0;6
+VETEMENT-2;Pantalon jean femme 48;23.0;1
 VETEMENT-3;T-shirt rose femme 52;30.0;6
-LIVRE-3;Le Père Goriot de Honoré de Balzac;11.0;15
+LIVRE-3;Le Père Goriot de Honoré de Balzac;11.0;8
 LIVRE-4;L'étranger de Albert Camus;11.0;5
 LIVRE-5;Voyage au bout de la nuit de Louis-ferdinand Céline;11.0;3
 BD-1;Tintin au Tibet;11.5;2

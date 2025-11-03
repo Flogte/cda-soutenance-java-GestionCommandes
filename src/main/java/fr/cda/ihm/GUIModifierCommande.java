@@ -8,7 +8,13 @@ import fr.cda.util.LoggerUtil;
 
 import java.util.ArrayList;
 import java.util.List;
-
+/**
+ * Classe de l'Interface Homme-Machine (IHM) dédiée à la modification des quantités
+ * de produits pour une commande spécifique.
+ * <p>
+ * Cette fenêtre permet à l'utilisateur de changer les quantités commandées de chaque
+ * ligne, tant que la commande n'est pas encore livrée.
+ */
 
 public class GUIModifierCommande implements FormulaireInt {
 
@@ -24,11 +30,12 @@ public class GUIModifierCommande implements FormulaireInt {
         Commande c = siteController.getSite().trouverCommandeParId(numCommande);
 
         // Creation du formulaire
-        Formulaire form = new Formulaire("Site de vente",this,400,300);
+        Formulaire form = new Formulaire("Modifier Commande",this,400,300);
         form.setPosition(20,10);
-        List<LigneCommande> listeLigneCommande = new ArrayList<>();
+        List<LigneCommande> listeLigneCommande;
         listeLigneCommande = c.getLignesCommandes();
         for (LigneCommande l : listeLigneCommande){
+            //pour chaque ligne de commande on affiche le stock disponible
             int stockDisponible = l.getProduitCommande().getQteStock();
             form.addText(l.getProduitCommande().getRef() + "_STOCK", "Stock disponnible :", false, String.valueOf(stockDisponible));
             form.addText(l.getProduitCommande().getRef(),l.getProduitCommande().getNom(),true,String.valueOf(l.getQuantiteCommande()));
@@ -52,23 +59,20 @@ public class GUIModifierCommande implements FormulaireInt {
     public void submit(Formulaire form,String nomSubmit) {
         if (nomSubmit.equals("VALIDER_MODIFS")) {
 
-            // Récupérer la commande actuelle
+            // on écupèrere la commande
             Commande commande = siteController.getSite().trouverCommandeParId(numCommande);
 
-            // Parcourir toutes les lignes de la commande
             for (LigneCommande ligne : commande.getLignesCommandes()) {
 
-                // On retrouve la valeur saisie dans le formulaire grâce à la référence produit
+                // on retrouve la valeur saisie dans le formulaire grâce à la référence produit
                 String refProduit = ligne.getProduitCommande().getRef();
                 String saisie = form.getValeurChamp(refProduit);
 
-                // Vérifier que la saisie n'est pas vide
                 if (saisie == null || saisie.isBlank()) {
                     form.setValeurChamp("RESULTATS", "La quantité du produit " + refProduit + " est vide.");
                     return;
                 }
 
-                // Vérifier que la saisie est bien un entier
                 int nouvelleQuantite;
                 try {
                     nouvelleQuantite = Integer.parseInt(saisie);
@@ -81,7 +85,6 @@ public class GUIModifierCommande implements FormulaireInt {
                     return;
                 }
 
-                // Mettre à jour la quantité de la ligne de commande
                 ligne.setQuantiteCommande(nouvelleQuantite);
             }
 

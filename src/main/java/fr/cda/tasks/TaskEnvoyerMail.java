@@ -17,6 +17,15 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Arrays;
 
+/**
+ * Classe Thread dédiée à l'envoi asynchrone d'un e-mail transactionnel via l'API Brevo.
+ * Cette tâche prend un fichier en paramètre, le joint à l'e-mail (nommé "CommandesLivrees.txt"),
+ * et l'envoie à un destinataire préconfiguré.
+ * L'API Key de Brevo est récupérée depuis la classe Config.
+ *
+
+ */
+
 public class TaskEnvoyerMail extends Thread{
     private Path cheminFichier;
 
@@ -34,20 +43,20 @@ public class TaskEnvoyerMail extends Thread{
                 return;
             }
 
-            // Configuration de l'API Brevo
+            // config API
             TransactionalEmailsApi apiInstance = new TransactionalEmailsApi(Configuration.getDefaultApiClient());
             ApiKeyAuth apiKey = (ApiKeyAuth) Configuration.getDefaultApiClient().getAuthentication("api-key");
             apiKey.setApiKey(Config.getApiKey());
 
             LoggerUtil.log.debug("Clé API Brevo configurée.");
 
-            // Préparation de la pièce jointe
+            // préparation de la pièce jointe
             byte[] fileContent = Files.readAllBytes(pathFichier);
             SendSmtpEmailAttachment attachment = new SendSmtpEmailAttachment();
             attachment.setName("CommandesLivrees.txt");
             attachment.setContent(fileContent);
 
-            //Préparation de l’e-mail
+            //préparation de l’e-mail
             SendSmtpEmailSender sender = new SendSmtpEmailSender();
             sender.setName("Mon Application");
             sender.setEmail("darksideofmine@hotmail.com");
@@ -67,7 +76,6 @@ public class TaskEnvoyerMail extends Thread{
             );
             sendSmtpEmail.setAttachment(Arrays.asList(attachment));
 
-            // 📨 Envoi de l’e-mail
             LoggerUtil.log.info("Envoi de l’e-mail à " + recipient.getEmail() + "...");
             apiInstance.sendTransacEmail(sendSmtpEmail);
             LoggerUtil.log.info("E-mail envoyé avec succès à " + recipient.getEmail());

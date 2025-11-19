@@ -1,6 +1,6 @@
-1;21/09/2022;Macron Brigitte;LIVRE-1=0;false;
-1;21/09/2022;Macron Brigitte;LIVRE-2=2;false;
-1;21/09/2022;Macron Brigitte;VETEMENT-1=4;false;
+1;21/09/2022;Macron Brigitte;LIVRE-1=0;true;
+1;21/09/2022;Macron Brigitte;LIVRE-2=3;true;
+1;21/09/2022;Macron Brigitte;VETEMENT-1=4;true;
 2;22/09/2022;Chirac Bernadette;VETEMENT-2=3;true;
 2;22/09/2022;Chirac Bernadette;VETEMENT-3=7;true;
 2;22/09/2022;Chirac Bernadette;LIVRE-3=7;true;

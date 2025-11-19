@@ -5125,3 +5125,62 @@ STOCK DU 2025-10-21
 [INFO ] 2025-11-02 23:13:28.665 [Thread-5] LoggerUtil - Sauvegarde FTP réussie.
 [INFO ] 2025-11-02 23:13:28.731 [Thread-3] LoggerUtil - Déconnexion FTP réussie.
 [INFO ] 2025-11-02 23:13:28.733 [Thread-3] LoggerUtil - Sauvegarde FTP réussie.
+[INFO ] 2025-11-03 08:42:05.982 [main] LoggerUtil - Lancement du programme.
+[INFO ] 2025-11-03 08:42:06.006 [main] LoggerUtil - === Début du chargement des produits depuis le fichier Produits.txt ===
+[INFO ] 2025-11-03 08:42:06.010 [main] LoggerUtil - Liste des produits mise à jour dans le site (10 produits).
+[INFO ] 2025-11-03 08:42:06.010 [main] LoggerUtil - === Début du chargement des bons de commande depuis le fichier Commandes.txt ===
+[INFO ] 2025-11-03 08:42:06.023 [main] LoggerUtil - Lecture terminée : 5 commandes créées sur 9 lignes.
+[INFO ] 2025-11-03 08:42:37.941 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-11-03 08:42:37.955 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-11-03 08:43:09.680 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-11-03 08:43:12.792 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-11-03 08:43:16.549 [AWT-EventQueue-0] LoggerUtil - Afficher tous les produits du stock.
+[INFO ] 2025-11-03 08:43:16.551 [AWT-EventQueue-0] LoggerUtil - 10 produits affichés.
+[INFO ] 2025-11-03 08:43:28.010 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[DEBUG] 2025-11-03 08:44:20.354 [AWT-EventQueue-0] LoggerUtil - Vérification si la commande n°2 est modifiable.
+[INFO ] 2025-11-03 08:44:26.096 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[DEBUG] 2025-11-03 08:44:40.806 [AWT-EventQueue-0] LoggerUtil - Vérification si la commande n°1 est modifiable.
+[DEBUG] 2025-11-03 08:45:13.413 [AWT-EventQueue-0] LoggerUtil - Vérification si la commande n°1 est modifiable.
+[INFO ] 2025-11-03 08:45:25.272 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-11-03 08:45:25.273 [AWT-EventQueue-0] LoggerUtil - Aucune commande à traiter.
+[INFO ] 2025-11-03 08:45:25.274 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-11-03 08:45:25.274 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-11-03 08:45:30.073 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-11-03 08:45:35.952 [AWT-EventQueue-0] LoggerUtil - === Début du processus de livraison des commandes ===
+[INFO ] 2025-11-03 08:45:35.952 [AWT-EventQueue-0] LoggerUtil - Traitement de la commande n°1
+[DEBUG] 2025-11-03 08:45:35.955 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-1 : 5 → 5
+[DEBUG] 2025-11-03 08:45:35.955 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit LIVRE-2 : 5 → 2
+[DEBUG] 2025-11-03 08:45:35.955 [AWT-EventQueue-0] LoggerUtil - Stock mis à jour pour le produit VETEMENT-1 : 6 → 2
+[INFO ] 2025-11-03 08:45:35.955 [AWT-EventQueue-0] LoggerUtil - Commande n°1 livrée avec succès.
+[INFO ] 2025-11-03 08:45:35.956 [AWT-EventQueue-0] LoggerUtil - Livraison terminée : 1 commande(s) livrée(s), 0 en échec.
+[INFO ] 2025-11-03 08:45:35.956 [AWT-EventQueue-0] LoggerUtil - === Fin du processus de livraison ===
+[INFO ] 2025-11-03 08:45:35.957 [AWT-EventQueue-0] LoggerUtil - === Début de la sauvegarde des commandes dans le fichier Commandes.txt ===
+[DEBUG] 2025-11-03 08:45:35.957 [AWT-EventQueue-0] LoggerUtil - Aucune commande à traiter.
+[INFO ] 2025-11-03 08:45:35.958 [AWT-EventQueue-0] LoggerUtil - Sauvegarde terminée : 9 lignes écrites pour 5 commande(s).
+[INFO ] 2025-11-03 08:45:35.958 [AWT-EventQueue-0] LoggerUtil - === Fin de la sauvegarde des commandes ===
+[INFO ] 2025-11-03 08:45:35.959 [AWT-EventQueue-0] LoggerUtil - === Début de la savegarde des produits dans le fichier le fichier Produits.txt ===
+[INFO ] 2025-11-03 08:45:49.604 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 557,00 € (5 livrées, 0 ignorées)
+[INFO ] 2025-11-03 08:45:56.001 [AWT-EventQueue-0] LoggerUtil - Afficher toutes les commandes.
+[INFO ] 2025-11-03 08:46:03.321 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 557,00 € (5 livrées, 0 ignorées)
+[INFO ] 2025-11-03 08:46:33.035 [AWT-EventQueue-0] LoggerUtil - Envoi du rapport des commandes livrées.
+[INFO ] 2025-11-03 08:46:33.035 [AWT-EventQueue-0] LoggerUtil - === Génération du fichier des ventes livrées ===
+[INFO ] 2025-11-03 08:46:33.036 [AWT-EventQueue-0] LoggerUtil - Ventes livrées calculées : 557,00 € (5 livrées, 0 ignorées)
+[INFO ] 2025-11-03 08:46:33.039 [AWT-EventQueue-0] LoggerUtil - Fichier rapport écrit : C:\Users\cdax24\IdeaProjects\ProjetSoutenance1FGerinte\data\CommandesLivrees.txt
+[INFO ] 2025-11-03 08:46:33.045 [Thread-1] LoggerUtil - === Début de l'envoi de l'e-mail avec pièce jointe ===
+[DEBUG] 2025-11-03 08:46:33.404 [Thread-1] LoggerUtil - Clé API Brevo configurée.
+[INFO ] 2025-11-03 08:46:33.419 [Thread-1] LoggerUtil - Envoi de l’e-mail à florian.gerinte@gmail.com...
+[INFO ] 2025-11-03 08:46:34.113 [Thread-1] LoggerUtil - E-mail envoyé avec succès à florian.gerinte@gmail.com
+[INFO ] 2025-11-03 08:46:34.113 [Thread-1] LoggerUtil - === Fin du processus d'envoi de l'e-mail ===
+[INFO ] 2025-11-03 08:48:02.695 [AWT-EventQueue-0] LoggerUtil - Sauvegarde FTP.
+[INFO ] 2025-11-03 08:48:02.881 [Thread-3] LoggerUtil -  === Démarrage du thread backupFTP ===
+[INFO ] 2025-11-03 08:48:02.881 [Thread-5] LoggerUtil -  === Démarrage du thread backupFTP ===
+[INFO ] 2025-11-03 08:48:02.896 [Thread-3] LoggerUtil - Connexion au serveur FTP...
+[INFO ] 2025-11-03 08:48:02.896 [Thread-5] LoggerUtil - Connexion au serveur FTP...
+[INFO ] 2025-11-03 08:48:03.399 [Thread-3] LoggerUtil - Envoi du fichier : Produits.aes
+[INFO ] 2025-11-03 08:48:03.468 [Thread-5] LoggerUtil - Envoi du fichier : Commandes.aes
+[INFO ] 2025-11-03 08:48:04.064 [Thread-3] LoggerUtil - Sauvegarde sur FTP du fichier : Produits.aes Ok !
+[INFO ] 2025-11-03 08:48:04.092 [Thread-5] LoggerUtil - Sauvegarde sur FTP du fichier : Commandes.aes Ok !
+[INFO ] 2025-11-03 08:48:04.174 [Thread-3] LoggerUtil - Déconnexion FTP réussie.
+[INFO ] 2025-11-03 08:48:04.174 [Thread-3] LoggerUtil - Sauvegarde FTP réussie.
+[INFO ] 2025-11-03 08:48:04.174 [Thread-5] LoggerUtil - Déconnexion FTP réussie.
+[INFO ] 2025-11-03 08:48:04.174 [Thread-5] LoggerUtil - Sauvegarde FTP réussie.

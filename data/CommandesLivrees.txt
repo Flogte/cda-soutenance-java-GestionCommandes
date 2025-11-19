@@ -1,5 +1,10 @@
 === RAPPORT DES VENTES LIVRÉES ===
-Commande 1 (Macron Brigitte) ignorée (non livrée)
+
+Commande 1 (Macron Brigitte) :
+   - LIVRE-1 x 0 = 0,00 €
+   - LIVRE-2 x 3 = 25,50 €
+   - VETEMENT-1 x 4 = 48,00 €
+   => Total commande : 73,50 €
 
 Commande 2 (Chirac Bernadette) :
    - VETEMENT-2 x 3 = 69,00 €
@@ -20,6 +25,6 @@ Commande 5 (Gerinte Florian) :
    => Total commande : 8,50 €
 
 -----------------------------------
-TOTAL GLOBAL : 483,50 €
-4 commande(s) livrée(s), 1 ignorée(s)
+TOTAL GLOBAL : 557,00 €
+5 commande(s) livrée(s), 0 ignorée(s)
 ===================================

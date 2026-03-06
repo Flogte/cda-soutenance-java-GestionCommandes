@@ -59,10 +59,10 @@ public class TaskEnvoyerMail extends Thread{
             //préparation de l’e-mail
             SendSmtpEmailSender sender = new SendSmtpEmailSender();
             sender.setName("Mon Application");
-            sender.setEmail("darksideofmine@hotmail.com");
+            sender.setEmail(Config.getMailSender());
 
             SendSmtpEmailTo recipient = new SendSmtpEmailTo();
-            recipient.setEmail("florian.gerinte@gmail.com");
+            recipient.setEmail(Config.getMailReceiver());
             recipient.setName("Destinataire Test");
 
             SendSmtpEmail sendSmtpEmail = new SendSmtpEmail();

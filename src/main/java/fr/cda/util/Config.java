@@ -61,4 +61,12 @@ public class Config {
     public static String getRemoteDir() {
         return dotenv.get("FTP_REMOTE_DIR");
     }
+
+    public static String getMailSender() {
+        return dotenv.get("MAIL_SENDER");
+    }
+
+    public static String getMailReceiver() {
+        return dotenv.get("MAIL_RECEIVER");
+    }
 }
